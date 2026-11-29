@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "title": "今日时尚策展简报",
-  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"model_not_found\",\"message\":\"No available channel for model gemini-3.7-flash under group gemini_官方订阅渠道 (distributor) (request id: 202611280529298719603648268d9d6CN3alUmw)\",\"type\":\"new_api_error\"}}",
+  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"model_not_found\",\"message\":\"No available channel for model gemini-3.7-flash under group gemini_官方订阅渠道 (distributor) (request id: 202611290435221729531798268d9d6grp7ZNT3)\",\"type\":\"new_api_error\"}}",
   "items": [
     {
-      "title": "ROA x C.P. Company Announce First Collaboration",
+      "title": "424 Is Doing Some Pretty Exceptional Things With Leather",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/11/roa-c-p-company-collabo-collection-release-info",
-      "publishedAt": "Fri, 27 Nov 2026 06:10:41 +0000",
-      "summary": "Italian footwear brand ROA and Italian luxury sportswear brand C.P. Company have announced their first collaborative collection. The two Italian brands, which have pursued design through different approaches, fuse technical outdoor gear with advanced sportswear, centering on a shared attitude toward material and manufacturing research and functionality.At the center of the collection is the NUNA 800 Fill Power Hooded Down Jacket, a reimagining of C.P. Company's iconic Goggle Jacket through ROA's lens. It features 10D water-repellent ripstop nylon filled with 800-fill-power down, and a custom c",
+      "url": "https://hypebeast.com/2026/11/424-fall-winter-2026-artigianale-leather-collection",
+      "publishedAt": "Sat, 28 Nov 2026 21:09:51 +0000",
+      "summary": "Summary 424’s Fall/Winter 2026 “ARTIGIANALE” collection explores leather craftsmanship through denim, corduroy, and paper-effect treatments.Fur-lined outerwear and heavily treated leather reinterpret familiar menswear staples through experimental material combinations.The collection introduces two new footwear silhouettes alongside collaborative pieces celebrating Sid Vicious and the Sex Pistols. That denim trucker jacket you’re looking at? It’s leather. The matching five-pocket jeans? Also leather. And that charcoal corduroy racing jacket? You get the point. For Fall/Winter 2026, Guillermo An",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -16,14 +16,14 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Froa-c-p-company-collabo-collection-release-info-ft.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F28%2F424-fall-winter-2026-artigianale-leather-collection-00.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "TOGA Drops Limited-Edition Sweatshirts Reimagining Champion's Reverse Weave",
+      "title": "Jun Takahashi’s UNDERCOVER and Nike Return With a Minimalist GYAKUSOU Capsule",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/11/toga-champion-reverse-weave-exclusive-collection-info",
-      "publishedAt": "Fri, 27 Nov 2026 06:09:34 +0000",
-      "summary": "TOGA, the label helmed by Yasuko Furuta, has unveiled an exclusive collection with American athletic wear brand Champion. The release features two styles—a crewneck sweatshirt and a hoodie—that take the authentic silhouette of Champion’s signature Reverse Weave as their base, updated with boldly printed, colorful TOGA logos.Reverse Weave is Champion’s proprietary construction method that prevents vertical shrinkage by cutting the fabric on the cross-grain rather than the standard vertical grain, while utilizing expansion gussets on the sides to manage horizontal shrinkage. For this special col",
+      "url": "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info",
+      "publishedAt": "Sat, 28 Nov 2026 06:00:51 +0000",
+      "summary": "Summary Nike and UNDERCOVER revive GYAKUSOU after a five-year hiatus.Highlights include the Alphafly 4 SP, Vomero Plus SP, and AeroLoft apparel.Drops start December 3 at UNDERCOVER before a December 11 global release. Jun Takahashi’s UNDERCOVER and Nike have officially unveiled the Holiday 2026 GYAKUSOU collection, marking the running label’s first release since 2021. Centered on 16 years of Nike innovation and Takahashi’s dual perspective as a designer and runner, the capsule evolves the “running in reverse” ethos for a new generation.Rather than using its historically eclectic palettes, GYAK",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -31,50 +31,51 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Ftoga-champion-reverse-weave-exclusive-collection-info00.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fnike-undercover-gyakusou-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Salomon’s Secret Black Friday Sale Includes the Sneakers That Defined Street Style This Year (Even Gore-Tex&#160;Models)",
+      "title": "V.A. x WILD THINGS Update Three Military-Inspired Classics in Urban Black",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/11/v-a-x-wild-things-collaboration-black-eddition-info",
+      "publishedAt": "Sun, 29 Nov 2026 04:09:46 +0000",
+      "summary": "V.A., the Tokyo Harajuku-based concept store directed by Hiroshi Fujiwara, has launched a collaborative collection with American outdoor brand WILD THINGS. The release features a uniquely processed Black Edition based on three of WILD THINGS' signature silhouettes: the HAPPY JACKET, MONSTER PARKA, and REVERSIBLE BELAY VEST.For this exclusive release, base models of varying colors were each garment-dyed black. While the main body is completely dyed, the zippers and stitching retain their original hues. This approach achieves a vintage-inspired finish, ensuring that every garment—despite being b",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fv-a-x-wild-things-collaboration-black-eddition-info00.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "The COMME des GARÇONS x Marimekko Capsule Cuts Four Finnish Prints Into Everyday Bags",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info",
+      "publishedAt": "Sun, 29 Nov 2026 03:30:37 +0000",
+      "summary": "Summary COMME des GARÇONS picked four textiles from Marimekko's print archive for a new capsule of bagsThe range covers two silhouettes, a tote and a shopper, and each comes in Large and MediumPrints range from a fruit pattern with an onion slipped in to a floral wreath motif, hand-drawn dots and stacked geometric stripes COMME des GARÇONS and Marimekko have teamed up on a capsule collection of totes and shoppers, built from four textiles that the Japanese label pulled from the Finnish house's extensive print library. The release keeps things to two bag shapes in two sizes, so the prints do mo",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F24%2Fcomme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Amazon Drops Surprise Birkin Black Friday Sale, With Hermès Bags for Up to 25%&#160;Off",
       "sourceName": "WWD",
-      "url": "https://wwd.com/shop/shop-shoes/salomon-black-friday-sale-gore-tex-sneakers-buy-deals-2026-1239467702/",
-      "publishedAt": "Fri, 27 Nov 2026 19:14:35 +0000",
-      "summary": "Fashion’s fascination with technical footwear shows no signs of waning, and Salomon’s Black Friday sale presents an opportunity to shop the trend for less.",
+      "url": "https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145/",
+      "publishedAt": "Sat, 28 Nov 2026 22:04:00 +0000",
+      "summary": "The authentic Birkin and Kelly bags are part of Amazon's Luxury Stores collection of gently-owned designer pieces.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "industry",
         "runway",
-        "brand",
-        "trend"
+        "brand"
       ],
       "imageUrl": ""
-    },
-    {
-      "title": "adidas' Winter Tank Feels Like a Summer Runner",
-      "sourceName": "Highsnobiety",
-      "url": "https://www.highsnobiety.com/p/adidas-dreamcushion-climawarm/",
-      "publishedAt": "Fri, 27 Nov 2026 17:40:00 GMT",
-      "summary": "The adidas Dreamcushion Climawarm Silver Pebble leads a three-pack that also includes Core Black and Sand Strata options.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": ""
-    },
-    {
-      "title": "Stone Island’s Milan Flagship Is a Material Research Lab in Its Own Right",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/11/stone-island-milan-flagship-store-renovation",
-      "publishedAt": "Fri, 27 Nov 2026 16:33:19 +0000",
-      "summary": "Summary Stone Island reunites with OMA/AMO to renovate and expand its 600-square-meter Milan flagship.Burnt cork, handmade fused glass, and recycled resin translate the brand’s garment research into architectural experimentation.Seven independent designers and creative studios contribute furniture, lighting, display objects, and sound systems to the space. What happens when you apply the same curiosity that goes into developing a Stone Island jacket to the design of an entire building’s interior? The Italian label’s newly renovated and expanded Milan flagship offers a pretty good answer.Reunit",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fstone-island-milan-flagship-store-renovation-00.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
@@ -85,13 +86,13 @@
     "industry"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/11/roa-c-p-company-collabo-collection-release-info",
-    "https://hypebeast.com/2026/11/toga-champion-reverse-weave-exclusive-collection-info",
-    "https://wwd.com/shop/shop-shoes/salomon-black-friday-sale-gore-tex-sneakers-buy-deals-2026-1239467702/",
-    "https://www.highsnobiety.com/p/adidas-dreamcushion-climawarm/",
-    "https://hypebeast.com/2026/11/stone-island-milan-flagship-store-renovation"
+    "https://hypebeast.com/2026/11/424-fall-winter-2026-artigianale-leather-collection",
+    "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info",
+    "https://hypebeast.com/2026/11/v-a-x-wild-things-collaboration-black-eddition-info",
+    "https://hypebeast.com/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info",
+    "https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145/"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-11-28T05:29:29.948Z"
+  "createdAt": "2026-11-29T04:35:22.243Z"
 }
