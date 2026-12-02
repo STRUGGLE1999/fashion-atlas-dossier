@@ -1,56 +1,14 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "title": "今日时尚策展简报",
-  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"model_not_found\",\"message\":\"No available channel for model gemini-3.7-flash under group gemini_官方订阅渠道 (distributor) (request id: 202612011300400872090418268d9d6ijNFQ9Lc)\",\"type\":\"new_api_error\"}}",
+  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"model_not_found\",\"message\":\"No available channel for model gemini-3.7-flash under group gemini_官方订阅渠道 (distributor) (request id: 202612021908103170410468268d9d6uyvd6pNA)\",\"type\":\"new_api_error\"}}",
   "items": [
     {
-      "title": "Has AI Pushed Fashion to its ‘Humanwashing’ Era?",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/has-ai-pushed-fashion-to-its-humanwashing-era",
-      "publishedAt": "Tue, 01 Dec 2026 10:00:00 +0000",
-      "summary": "As luxury brands weigh the creative and commercial opportunities of generative AI against the reputational risks, a new marketing dilemma is emerging: how to sell human creativity in an age of “humanwashing”.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b0da70fc242ead6ca252d55/master/pass/-story%20(9).jpg"
-    },
-    {
-      "title": "Schott and NANGA Fuse Cowhide Leather With Technical Down for FW26",
+      "title": "Kith Unveils Its Sixth Annual Kithmas 2026 Collection Featuring Braun, Birkenstock, and Disney's 'The Muppets'",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/schott-nanga-2026-fw-leather-comb-hooded-down-jacket-collab-release-info",
-      "publishedAt": "Tue, 01 Dec 2026 08:50:32 +0000",
-      "summary": "Summary NANGA’s waterproof AURORA-TEX® shell pairs with Schott’s durable cowhide leather panels.Recycled 650-fill down delivers dependable warmth for everyday or active wear.The jacket is available now on mix.tokyo for approx. $688 USD. Schott and NANGA have teamed up for a Fall/Winter 2026 outerwear collaboration. Bringing together Schott’s legacy of American-made leather craftsmanship and NANGA’s technical cold-weather expertise, the “Leather Comb. Hooded Down Jacket” infuses rugged Americana with Japanese flair.Anchoring the jacket’s construction is a material pairing that spotlights each b",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fschott-x-nanga-2026-fw-leather-comb-hooded-down-jacket-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "nonnative x Pendleton Rework Three Inline Staples in Patchwork Plaid Wool",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/nonnative-pendleton-fall-winter-2026-exclusive-capsule-collaboration-release-info",
-      "publishedAt": "Tue, 01 Dec 2026 08:36:18 +0000",
-      "summary": "Summary nonnative and Pendleton rework three nonnative staples for an exclusive FW26 capsule.Each piece uses Pendleton wool-nylon in a navy-and-black patchwork plaid.A field jacket, a shirt jacket and drawstring trousers form a full matching set. nonnative has partnered with Pendleton on an exclusive Fall/Winter 2026 capsule. Known for refining military and workwear staples into sleek, functional silhouettes, nonnative reimagines three of its core inline models using a custom Pendleton wool-nylon textile. The standout patchwork plaid fabric plays with varied check scales and tonal navy color c",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fnonnative-pendleton-fall-winter-2026-exclusive-capsule-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "weber Unveils a Vintage-Inspired Collection Reimagining Iconic Scenes from Titanic",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/weber-titanic-30th-anniversary-collaboration-release-info",
-      "publishedAt": "Tue, 01 Dec 2026 08:06:41 +0000",
-      "summary": "A collaboration collection between the film Titanic and weber is here. With Titanic approaching its 30th anniversary in 2027, the movie's key visuals and iconic motifs have been reinterpreted through weber's unique vintage lens. The lineup features a total of nine items, including four T-shirts, one sweatshirt, and goods such as a tote bag and a cup-and-saucer set.The T-shirts feature the original theatrical key visuals and memorable scenes, delivering a finish that channels ’90s movie merchandise. Using a multi-color silkscreen process based on their proprietary color-separation theory and pl",
+      "url": "https://hypebeast.com/2026/12/kith-sixth-annual-kithmas-2026-collection-featuring-asics-yeti-swarovski-monopoly-braun-birkenstock-disney-the-muppets-tumi",
+      "publishedAt": "Wed, 02 Dec 2026 09:33:17 +0000",
+      "summary": "Summary Kith has officially announced its sixth annual Kithmas 2026 collection spanning men's, women's, and kids sizing alongside home goods and collectiblesHighlights include a 15-Year Anniversary Monopoly board, Braun Swiss watches, Fellow coffee equipment, Birkenstock shearling footwear, and debut partnerships with Disney's 'The Muppets' and Fleur du MalThe collection releases globally on Friday, December 4, in-store, online, and via the Kith App at 11 a.m. across New York, London, Paris, and Tokyo time zones Kith has officially unveiled Kithmas 2026, marking the New York label’s sixth annu",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -58,37 +16,79 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fweber-titanic-30th-anniversary-collaboration-release-info00.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fkith-sixth-annual-kithmas-2026-collection-featuring-asics-yeti-swarovski-monopoly-braun-birkenstock-disney-the-muppets-tumi-000.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "How to Get a Retail Partnership Right with Net-a-Porter’s Heather Kaminetsky and Anna Sui",
+      "title": "Chanel's Matthieu Blazy Takes Home Designer of the Year at the 2026 Fashion Awards",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/chanel-matthieu-blazy-designer-of-the-year-2026-fashion-awards",
+      "publishedAt": "Wed, 02 Dec 2026 01:44:42 +0000",
+      "summary": "Summary Chanel's Matthieu Blazy claimed the night's top prize, Designer of the Year, at the 2026 Fashion Awards in LondonHosted by Ncuti Gatwa at the Royal Albert Hall, the ceremony also recognized Simone Rocha, Louise Trotter, Awar Odhiang, and Gabriel MosesYohji Yamamoto received the Lifetime Achievement award, while British Fashion Council CEO Laura Weir championed human craft across the UK Chanel and Matthieu Blazy claimed the top prize of the night at the 2026 Fashion Awards, with Blazy officially named Designer of the Year. Hosted by Ncuti Gatwa at London’s Royal Albert Hall on Monday ni",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fchanel-matthieu-blazy-designer-of-the-year-2026-fashion-awards-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Alexander McQueen Taps Virginia Burlina as Creative Director",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
+      "publishedAt": "Wed, 02 Dec 2026 01:39:46 +0000",
+      "summary": "Summary Alexander McQueen and parent company Kering have appointed Virginia Burlina as the London-based fashion house's new creative directorMost recently head of design at Maison Margiela, Burlina succeeds Seán McGirr and becomes the second female designer to lead the brandHer arrival marks Kering's latest major creative shakeup following Martine Rose's appointment at Balenciaga and Anthony Vaccarello's exit from Saint Laurent Alexander McQueen has officially appointed Virginia Burlina as its new creative director, succeeding Seán McGirr less than two months after his departure. Announced Tue",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Falexander-mcqueen-taps-virginia-burlina-as-creative-director-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Lafayette 148 New York Pre-Fall 2027",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/how-to-get-a-retail-partnership-right-with-net-a-porters-heather-kaminetsky-and-anna-sui",
-      "publishedAt": "Tue, 01 Dec 2026 05:30:00 +0000",
-      "summary": "At the Vogue Business Global Summit in New York, Sui and Kaminetsky joined us on stage to discuss their partnership and navigating retail amid an increasingly challenging landscape for American fashion.",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/lafayette-148",
+      "publishedAt": "Wed, 02 Dec 2026 19:04:02 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b0d9ab069e344e30c1b53cf/master/pass/VBGSNYC-YNAP-vogue-business-story.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b0fe7df0a7489c7ab86db00/master/pass/00001-lafayette-148-new-york-pre-fall-2027-credit-brand.jpg"
+    },
+    {
+      "title": "MM6 Maison Margiela Pre-Fall 2027 Menswear",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027-menswear/mm6-maison-martin-margiela",
+      "publishedAt": "Wed, 02 Dec 2026 19:04:02 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b094ebb24d392399996ac07/master/pass/00002-mm6-maison-margiela-pre-fall-2027-credit-brand.jpg"
     }
   ],
   "trendTags": [
-    "runway",
-    "trend",
+    "streetwear",
     "brand",
-    "streetwear"
+    "trend",
+    "runway"
   ],
   "sourceUrls": [
-    "https://www.vogue.com/article/has-ai-pushed-fashion-to-its-humanwashing-era",
-    "https://hypebeast.com/2026/12/schott-nanga-2026-fw-leather-comb-hooded-down-jacket-collab-release-info",
-    "https://hypebeast.com/2026/12/nonnative-pendleton-fall-winter-2026-exclusive-capsule-collaboration-release-info",
-    "https://hypebeast.com/2026/12/weber-titanic-30th-anniversary-collaboration-release-info",
-    "https://www.vogue.com/article/how-to-get-a-retail-partnership-right-with-net-a-porters-heather-kaminetsky-and-anna-sui"
+    "https://hypebeast.com/2026/12/kith-sixth-annual-kithmas-2026-collection-featuring-asics-yeti-swarovski-monopoly-braun-birkenstock-disney-the-muppets-tumi",
+    "https://hypebeast.com/2026/12/chanel-matthieu-blazy-designer-of-the-year-2026-fashion-awards",
+    "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
+    "https://www.vogue.com/fashion-shows/pre-fall-2027/lafayette-148",
+    "https://www.vogue.com/fashion-shows/pre-fall-2027-menswear/mm6-maison-martin-margiela"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-01T13:00:40.138Z"
+  "createdAt": "2026-12-02T19:08:10.380Z"
 }
