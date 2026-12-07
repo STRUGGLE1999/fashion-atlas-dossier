@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "title": "今日时尚策展简报",
-  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"model_not_found\",\"message\":\"No available channel for model gemini-3.7-flash under group gemini_官方订阅渠道 (distributor) (request id: 202612060450116487855268268d9d6LqduUEnP)\",\"type\":\"new_api_error\"}}",
+  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"model_not_found\",\"message\":\"No available channel for model gemini-3.7-flash under group gemini_官方订阅渠道 (distributor) (request id: 202612070510007320841618268d9d6A1BaT26f)\",\"type\":\"new_api_error\"}}",
   "items": [
     {
-      "title": "KATSEYE’s Lara Raj and Megan Skiendiel Wear Ornate Rahul Mishra Gowns to Variety’s Hitmaker&#160;Brunch",
+      "title": "EXCLUSIVE: Lamborghini Teams With Sprayground on New Bag&#160;Collection",
       "sourceName": "WWD",
-      "url": "https://wwd.com/pop-culture/celebrity-news/katseye-raj-skiendiel-rahul-mishra-hitmaker-brunch-1239482656/",
-      "publishedAt": "Sat, 05 Dec 2026 21:57:55 +0000",
-      "summary": "The bandmates looked like walking sculptures in intricately beaded gowns from the Rahul Mishra Fall 2026 Couture collection.",
+      "url": "https://wwd.com/fashion-news/fashion-scoops/lamborghini-sprayground-bag-collection-launch-1239482152/",
+      "publishedAt": "Mon, 07 Dec 2026 05:01:00 +0000",
+      "summary": "The 12-piece bag collection combines the Italian luxury car manufacturer's design aesthetic with the accessory brand's streetwear style.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "industry",
@@ -19,11 +19,11 @@
       "imageUrl": ""
     },
     {
-      "title": "ERYON's Debut Fragrance Wardrobe Maps the Swiss Alps From Dawn to Dark",
+      "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/eryon-swiss-house-of-scent-debut-collection-release-info",
-      "publishedAt": "Sun, 06 Dec 2026 04:00:14 +0000",
-      "summary": "Summary ERYON debuts eight Eaux de Parfum by perfumer Clémence Besse across three registers.Each scent captures an alpine moment, from dawn-lit iris to fir-laced, ambery nights.A refillable, river-stone bottle with a magnetic cap mirrors Swiss design restraint. ERYON, a new house of scent based in Lucerne, arrives with a debut collection that reads like a single day in the Swiss Alps, traced from first light to the depths of night. Founded by Nathalie Noël and Thomas Serres, with every composition authored by In-House Perfumer Clémence Besse, the house pairs the rigor of Swiss design with the ",
+      "url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
+      "publishedAt": "Fri, 04 Dec 2026 21:46:36 +0000",
+      "summary": "SummaryAlexander McQueen hired Virginia Burlina as its new Creative Director; Prada Group rebranded as the 1913 Group.Levi's confirmed its Saint Laurent 501s at the BoF Voices summit, while Supreme and the Virgil Abloh Foundation reissued the Pan-African Flag Box Logo design.Chanel's Matthieu Blazy won Designer of the Year at the Fashion Awards, and IShowSpeed launched his own footwear line Balun.Alexander McQueen Taps Virginia Burlina as Creative DirectorKering wasted little time filling the top job at Alexander McQueen, announcing Virginia Burlina less than two months after Seán McGirr's Oct",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -31,42 +31,14 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Feryon-swiss-house-of-scent-debut-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fmcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme-0-2.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "The Street Style Set’s Favorite Winter Jackets",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
-      "publishedAt": "Sat, 05 Dec 2026 11:00:00 +0000",
-      "summary": "It’s finally winter-jacket weather, which means we’re pulling out all of our favorite puffers and shearlings.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6ac68f058c0d85d71b8f5e9b/master/pass/ParisFashionWeek_SS27_streetstyle_day9_philoh_15.jpg"
-    },
-    {
-      "title": "The Best Quiet Luxury Handbags Are Minimalist and Chic",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/minimalist-bags",
-      "publishedAt": "Sat, 05 Dec 2026 11:00:00 +0000",
-      "summary": "Looking for a quiet luxury handbag? These minimalist styles from The Row, Loewe, Celine, and more are forever stylish and perfectly practical.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/697d04394b9a55270917ce96/master/pass/VOGUE_MINIMALISTBAG_HOLDING_1080x1350_1B_FINAL.gif"
-    },
-    {
-      "title": "BEAMS PLUS and Suntory Whisky Toki® Partner on a Bowling Shirt Collection Built Around the Finer Details",
+      "title": "EVISU and SP5DER Link up for Their First-Ever Collaboration",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/beams-plus-suntory-whisky-toki-bowling-shirt-collection",
-      "publishedAt": "Fri, 04 Dec 2026 20:00:45 +0000",
-      "summary": "BEAMS PLUS is teaming up with Suntory Whisky Toki on a bowling shirt collection, the first time the two have worked together, and Hypebeast has the first look. The collaboration lands as BEAMS marks its 50th anniversary and Toki its 10th, a milestone that carries forward Suntory Whisky’s long legacy of craftsmanship and the art of blending, dating back to 1923. Both the highball and the bowling shirt started as American ideas that Japan spent decades refining. Each shirt is embroidered in Japan.The Suntory Whisky Toki x BEAMS PLUS collection releases Thursday, December 17 at beams-america.com ",
+      "url": "https://hypebeast.com/2026/12/evisu-sp5der-collaboration-collection-release-info",
+      "publishedAt": "Sun, 06 Dec 2026 10:00:12 +0000",
+      "summary": "Summary EVISU and SP5DER unite for a 13-piece collection blending Japanese denim with punk graphics.Highlights include the Red and White-Painted Daicock Jeans, Spider-Web Hoodies, Distressed Cardigans and more. Launches globally on December 14 with priced ranging from $75 - $425 USD. EVISU and SP5DER have teamed up for the first time on a 13-piece collection, including three Japan exclusives, that combines the best-known motifs of both brands.Denim leads the lineup. The Red Daicock Jeans come in dark indigo denim with a red daicock that stretches down both back legs, topped with the red kanji ",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -74,7 +46,36 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Fbeams-plus-and-suntory-whisky-toki-partner-on-a-bowling-shirt-collection-built-around-the-finer-details-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F06%2Fevisu-sp5der-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
+      "publishedAt": "Sat, 05 Dec 2026 04:00:46 +0000",
+      "summary": "Summary WIND AND SEA has unveiled an eight-piece collection themed around 'The Mandalorian and Grogu'The lineup covers headwear, T-shirts, a long-sleeve, a crewneck, a hoodie and a blanket credited to Hiroto NishiNearly everything is cut from 100% cotton, while the two caps use polyester and a cotton-nylon blend WIND AND SEA is dropping its The Mandalorian and Grogu collection, an eight-piece capsule that runs from headwear to a home piece. The Japanese label keeps the palette tight, mostly black, gray, white and a few earthy tones, so the character graphics do the talking.The headwear takes t",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fftstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Fendi Pre-Fall 2027",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/fendi",
+      "publishedAt": "Mon, 07 Dec 2026 05:06:40 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b118493447818f7941ac56a/master/pass/00001-fendi-pre-fall-2027-credit-brand.jpg"
     }
   ],
   "trendTags": [
@@ -85,13 +86,13 @@
     "streetwear"
   ],
   "sourceUrls": [
-    "https://wwd.com/pop-culture/celebrity-news/katseye-raj-skiendiel-rahul-mishra-hitmaker-brunch-1239482656/",
-    "https://hypebeast.com/2026/12/eryon-swiss-house-of-scent-debut-collection-release-info",
-    "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
-    "https://www.vogue.com/article/minimalist-bags",
-    "https://hypebeast.com/2026/12/beams-plus-suntory-whisky-toki-bowling-shirt-collection"
+    "https://wwd.com/fashion-news/fashion-scoops/lamborghini-sprayground-bag-collection-launch-1239482152/",
+    "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
+    "https://hypebeast.com/2026/12/evisu-sp5der-collaboration-collection-release-info",
+    "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
+    "https://www.vogue.com/fashion-shows/pre-fall-2027/fendi"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-06T04:50:11.720Z"
+  "createdAt": "2026-12-07T05:10:00.803Z"
 }
