@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+      "title": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
-      "publishedAt": "Fri, 11 Dec 2026 21:51:52 +0000",
-      "summary": "SummaryLouis Vuitton opened its largest store in Hong Kong and BEAMS PLUS debuted a permanent LA shop.Virgil Abloh: The Codes opened in New York, and the 2027 Met Gala named its co-chairs.Dior highlights Irish craft in Dublin, while Princess Diana’s “Revenge Dress” hits $7.2M at auction.Dior Celebrates Irish Savoir-Faire and Heritage for Fall 2027Jonathan Anderson turned his gaze home to Ireland for Dior’s Fall 2027 collection, which was presented at Trinity College Dublin on December 4. Merging his own Irish roots with Christian Dior’s legacy, Anderson enlisted historic mills and home-based a",
+      "url": "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
+      "publishedAt": "Sun, 13 Dec 2026 01:39:28 +0000",
+      "summary": "Summary Willo Perron of Perron Studios has designed the relocated sacai Landmark store in Hong Kong, which opened on December 9Building on his work for sacai’s Beijing and Selfridges locations, Perron transforms exterior construction hardware into sculptural interior fixturesThe opening introduces two exclusive unisex garments alongside early releases from the Spring/Summer 2027 collections sacai has officially relocated its sacai Landmark store in Hong Kong, unveiling an industrial-meets-fluid space designed by creative polymath Willo Perron of Perron Studios alongside a duo of opening-exclus",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -16,65 +16,63 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fdior-dublin-met-gala-virgil-abloh-princess-diana-0.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fwillo-perron-designs-sacai-relocated-landmark-store-hong-kong-000.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway",
-      "publishedAt": "Fri, 11 Dec 2026 23:48:40 +0000",
-      "summary": "At Vivienne Westwood’s first runway show in Latin America, the dancers had the floor before the models did. On December 10, the British house presented its Spring/Summer 2027 co-ed collection in Mexico City’s Plaza de la República, with the Monumento a la Revolución looming above. La Mexicana, Compañía de Danza Folklórica opened with the Jalisco section of \"Solo Entre Todos\" and \"El Principio\", pairing folkloric dance with contemporary movement as the company marked its 25th anniversary. Under creative director Andreas Kronthaler, the collection took notable cues from a summer spent indoors. D",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend",
-        "runway"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fvivienne-westwood-mexico-city-spring-summer-2027-runway-0.png?w=800&cbr=1&q=90&format=png&fit=max"
-    },
-    {
-      "title": "It’s Sweater Weather! Get Cozy the Street Style Way",
+      "title": "Heirlome Pre-Fall 2027",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
-      "publishedAt": "Sat, 12 Dec 2026 11:00:00 +0000",
-      "summary": "See how street stylers make knits the foundation of a winter wardrobe.",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
+      "publishedAt": "Sun, 13 Dec 2026 10:46:18 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/69b18f32faa06ce459f4b4d7/master/pass/PFW_fw26_streetstyle_day8_philoh_21.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b19679459932bb77e6b2c57/master/pass/00001-heirlome-pre-fall-2027-credit-brand.jpg"
     },
     {
-      "title": "Blake Lively Wears Every Shade of Chocolate in the Box",
+      "title": "Ashlyn Pre-Fall 2027",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/blake-lively-wears-every-shade-of-chocolate-in-the-box-2026-12-12",
-      "publishedAt": "Sat, 12 Dec 2026 10:41:22 +0000",
-      "summary": "Even in head-to-toe neutrals, Blake Lively is ever the maximalist, stepping out in stompy boots and all the textures for a New York winter’s day.",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
+      "publishedAt": "Sun, 13 Dec 2026 10:46:18 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b1d22d77f100c183c566e2b/master/pass/2309413416"
+      "imageUrl": "https://assets.vogue.com/photos/6b1811686e2329982520464e/master/pass/00001-ashlyn-pre-fall-2027-credit-brand.jpg"
     },
     {
-      "title": "UNIQLO and Pokémon Link up for a Pokécology-Inspired UT Capsule Collection",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/uniqlo-and-pokemon-link-up-for-a-pokecology-inspired-ut-capsule-collection",
-      "publishedAt": "Sat, 12 Dec 2026 04:00:47 +0000",
-      "summary": "Summary UNIQLO UT and Pokémon reconnect for a 10-piece graphic T-shirt collection for SS27.Designs feature Pikachu, Gengar, Ditto, Eevee evolutions, Dragonite and Mega Lucario Z in a \"Pokécology\" aesthetic.Releasing in Japan in late April 2027. UNIQLO has unveiled an early preview of its upcoming Pokémon UT graphic T-shirt collection. Following the second drop earlier this year that celebrated Pokémon’s 30th anniversary through archival watercolor and Game Boy pixel-art graphics, Uniqlo is shifting focus toward \"Pokécology\" for its latest drop.The 10-piece capsule splits evenly between five ad",
+      "title": "LoveShackFancy Pre-Fall 2027",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
+      "publishedAt": "Sun, 13 Dec 2026 10:46:18 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b1a76a2a8152bd9e73e3ec7/master/pass/00001-loveshackfancy-pre-fall-2027-credit-brand.jpg"
+    },
+    {
+      "title": "Vans' Cozy Skate Shoe Has a Soft Spot for Scottish Knitwear",
+      "sourceName": "Highsnobiety",
+      "url": "https://www.highsnobiety.com/p/vans-x-pringle-of-scotland-premium-authentic/",
+      "publishedAt": "Sun, 13 Dec 2026 08:09:00 GMT",
+      "summary": "Vans teams up with Scottish knitwear label Pringle of Scotland to give its classic Authentic sneaker a winter makeover, complete with brushed wool.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
         "brand",
-        "trend",
-        "runway"
+        "trend"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F09%2Fpokemon-uniqlo-ut-collaboration-collection-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": ""
     }
   ],
   "trendTags": [
@@ -84,13 +82,13 @@
     "runway"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
-    "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway",
-    "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
-    "https://www.vogue.com/article/blake-lively-wears-every-shade-of-chocolate-in-the-box-2026-12-12",
-    "https://hypebeast.com/2026/12/uniqlo-and-pokemon-link-up-for-a-pokecology-inspired-ut-capsule-collection"
+    "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
+    "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
+    "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
+    "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
+    "https://www.highsnobiety.com/p/vans-x-pringle-of-scotland-premium-authentic/"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-12T12:57:31.580Z"
+  "createdAt": "2026-12-13T10:46:23.344Z"
 }
