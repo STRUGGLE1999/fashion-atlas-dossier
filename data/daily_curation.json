@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "title": "今日时尚策展简报",
-  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
+  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：fetch failed",
   "items": [
     {
-      "title": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong",
+      "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
-      "publishedAt": "Sun, 13 Dec 2026 01:39:28 +0000",
-      "summary": "Summary Willo Perron of Perron Studios has designed the relocated sacai Landmark store in Hong Kong, which opened on December 9Building on his work for sacai’s Beijing and Selfridges locations, Perron transforms exterior construction hardware into sculptural interior fixturesThe opening introduces two exclusive unisex garments alongside early releases from the Spring/Summer 2027 collections sacai has officially relocated its sacai Landmark store in Hong Kong, unveiling an industrial-meets-fluid space designed by creative polymath Willo Perron of Perron Studios alongside a duo of opening-exclus",
+      "url": "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info",
+      "publishedAt": "Mon, 14 Dec 2026 10:05:26 +0000",
+      "summary": "Summary Nanamica-produced THE NORTH FACE Purple Label and Palace Skateboards have unveiled their third Japan-exclusive capsule collection for Fall/Winter 2026Built around the concept “The City with Purple Wind, Again,” the nine-piece range reworks archival silhouettes using high-density cotton CORDURA weather cloth and WINDSTOPPER® by GORE-TEX LABS® liningsPriced between ¥15,400 and ¥121,000, the collaborative drop releases exclusively in Japan on December 19, 2026, via Palace stores, online, and Dover Street Market Ginza THE NORTH FACE Purple Label and Palace Skateboards have teamed up once a",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -16,63 +16,66 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fwillo-perron-designs-sacai-relocated-landmark-store-hong-kong-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Heirlome Pre-Fall 2027",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
-      "publishedAt": "Sun, 13 Dec 2026 10:46:18 +0000",
-      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b19679459932bb77e6b2c57/master/pass/00001-heirlome-pre-fall-2027-credit-brand.jpg"
-    },
-    {
-      "title": "Ashlyn Pre-Fall 2027",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
-      "publishedAt": "Sun, 13 Dec 2026 10:46:18 +0000",
-      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b1811686e2329982520464e/master/pass/00001-ashlyn-pre-fall-2027-credit-brand.jpg"
-    },
-    {
-      "title": "LoveShackFancy Pre-Fall 2027",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
-      "publishedAt": "Sun, 13 Dec 2026 10:46:18 +0000",
-      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b1a76a2a8152bd9e73e3ec7/master/pass/00001-loveshackfancy-pre-fall-2027-credit-brand.jpg"
-    },
-    {
-      "title": "Vans' Cozy Skate Shoe Has a Soft Spot for Scottish Knitwear",
-      "sourceName": "Highsnobiety",
-      "url": "https://www.highsnobiety.com/p/vans-x-pringle-of-scotland-premium-authentic/",
-      "publishedAt": "Sun, 13 Dec 2026 08:09:00 GMT",
-      "summary": "Vans teams up with Scottish knitwear label Pringle of Scotland to give its classic Authentic sneaker a winter makeover, complete with brushed wool.",
+      "title": "James Blake Spotlights Stone Island's Hand-Decoloured Leather Jacket for SS27",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/james-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27",
+      "publishedAt": "Mon, 14 Dec 2026 01:19:45 +0000",
+      "summary": "Stone Island has unveiled its new Hand-Decoloured Leather pilot jacket for Spring/Summer 2027, worn by musician James Blake as part of the brand’s ongoing Community as a Form of Research project. Continuing the Italian label’s seasonal exploration of “landscape” from nature to the city, the collection introduces time as a new dimension—examining how shifts in light, temperature, and atmosphere transform surfaces from dawn through daylight and twilight into night.Constructed from lambskin treated with vegetable tanning to achieve a crisper hand than traditional chemical methods, the zippered pi",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
         "brand",
-        "trend"
+        "trend",
+        "runway"
       ],
-      "imageUrl": ""
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F13%2Fjames-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "LISA Turns BAPE’s Iconic Camo Pink for Her ‘Alter Ego’ Persona Kiki",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info",
+      "publishedAt": "Mon, 14 Dec 2026 06:29:50 +0000",
+      "summary": "Summary The capsule is built around Kiki, one of the five characters on LISA's 2025 debut solo album 'Alter Ego'An exclusive pink BAPE x LISA CAMO runs through the apparel and accessories, paired with joint branding and artworkBAPE's BABY LISA character takes on Kiki's look, tying the album's world to the label's own cast BAPE and LISA have teamed up on the BAPE x LISA Collection, a capsule that brings the BLACKPINK star's Alter Ego world into the Japanese label's streetwear catalog. The collection is built around Kiki, the pink-haired, mic-toting, Y2K-styled persona among the five characters ",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2FftBAPE-a-bathing-ape-LISA-Alter-Ego-Collaboration-collection-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Palace Skateboards and Winmau Debut Collaborative Holiday 2026 Collection",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/palace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info",
+      "publishedAt": "Mon, 14 Dec 2026 05:33:46 +0000",
+      "summary": "Summary Palace Skateboards and darts brand Winmau have unveiled a collaborative collection for the final delivery of Holiday ‘26Anchored by a high-contrast black and vivid green palette, the lineup spans tournament-inspired apparel alongside co-branded dartboards, darts, and flightsCampaign visuals unite three-time world champion Michael van Gerwen and Palace skater Rory Milanes inside a traditional pub Palace Skateboards has teamed up with leading darts brand Winmau to debut the Palace Winmau collaborative collection for the final delivery of Holiday 2026. Merging traditional sporting aesthet",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info-00.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Peak Gorpcore: Introducing LV LVTITUDE, Pharrell Williams’s New Line at Louis Vuitton Menswear",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/slideshow/peak-gorpcore-introducing-lv-lvtitude-pharrell-williamss-new-line-at-louis-vuitton-menswear",
+      "publishedAt": "Mon, 14 Dec 2026 11:00:00 +0000",
+      "summary": "Pharrell Williams has produced a new line for Louis Vuitton combining the elegant élan of his dandy style with the technical functionalism of gorpcore geeks.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b1af84abad0e7191d6e7e2e/master/pass/LOUIS%20VUITTON%20MEN%E2%80%99S%20LVTITUDE%20SPRING%20SUMMER%20LOOK%206.jpg"
     }
   ],
   "trendTags": [
@@ -82,13 +85,13 @@
     "runway"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
-    "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
-    "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
-    "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
-    "https://www.highsnobiety.com/p/vans-x-pringle-of-scotland-premium-authentic/"
+    "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info",
+    "https://hypebeast.com/2026/12/james-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27",
+    "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info",
+    "https://hypebeast.com/2026/12/palace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info",
+    "https://www.vogue.com/slideshow/peak-gorpcore-introducing-lv-lvtitude-pharrell-williamss-new-line-at-louis-vuitton-menswear"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-13T10:46:23.344Z"
+  "createdAt": "2026-12-14T11:32:14.941Z"
 }
