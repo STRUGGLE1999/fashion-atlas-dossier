@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "title": "今日时尚策展简报",
-  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：fetch failed",
+  "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
+      "title": "Pharrell Williams Bridges City Tailoring and Outdoor Technicity in Louis Vuitton's LV LVTITUDE SS27 Collection",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info",
-      "publishedAt": "Mon, 14 Dec 2026 10:05:26 +0000",
-      "summary": "Summary Nanamica-produced THE NORTH FACE Purple Label and Palace Skateboards have unveiled their third Japan-exclusive capsule collection for Fall/Winter 2026Built around the concept “The City with Purple Wind, Again,” the nine-piece range reworks archival silhouettes using high-density cotton CORDURA weather cloth and WINDSTOPPER® by GORE-TEX LABS® liningsPriced between ¥15,400 and ¥121,000, the collaborative drop releases exclusively in Japan on December 19, 2026, via Palace stores, online, and Dover Street Market Ginza THE NORTH FACE Purple Label and Palace Skateboards have teamed up once a",
+      "url": "https://hypebeast.com/2026/12/pharrell-williams-louis-vuittons-lv-lvtitude-ss27-collection-lookbook-release-info",
+      "publishedAt": "Tue, 15 Dec 2026 01:55:41 +0000",
+      "summary": "Summary Louis Vuitton Men's Creative Director Pharrell Williams has unveiled the LV LVTITUDE Spring-Summer 2027 collection tailored to a lifestyle suspended between city and natureThe lineup pairs 1960s and '70s activewear codes with technical materials including tonal Monogram Ripstop, water-repellent silk, and sanded aluminum bag hardwareLaunching globally on January 1, 2027, the offering introduces four new technical bags alongside the topographical-soled LV Ramble sneaker Louis Vuitton has officially introduced the LV LVTITUDE Spring/Summer 2027 Men's Collection, a new line designed by Men",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -16,14 +16,14 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpharrell-williams-louis-vuittons-lv-lvtitude-ss27-collection-lookbook-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "James Blake Spotlights Stone Island's Hand-Decoloured Leather Jacket for SS27",
+      "title": "Bottega Veneta Reimagines Signature Motifs for FW26 Eyewear",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/james-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27",
-      "publishedAt": "Mon, 14 Dec 2026 01:19:45 +0000",
-      "summary": "Stone Island has unveiled its new Hand-Decoloured Leather pilot jacket for Spring/Summer 2027, worn by musician James Blake as part of the brand’s ongoing Community as a Form of Research project. Continuing the Italian label’s seasonal exploration of “landscape” from nature to the city, the collection introduces time as a new dimension—examining how shifts in light, temperature, and atmosphere transform surfaces from dawn through daylight and twilight into night.Constructed from lambskin treated with vegetable tanning to achieve a crisper hand than traditional chemical methods, the zippered pi",
+      "url": "https://hypebeast.com/2026/12/bottega-veneta-reimagines-signature-motifs-for-fw26-eyewear",
+      "publishedAt": "Tue, 15 Dec 2026 09:09:22 +0000",
+      "summary": "Summary Bottega Veneta unveils its Fall-Winter 2026 sun and optical eyewear lineup.Signature Sardine and Ribbon motifs return across curved organic acetate frames.Slim metal pilots with snap-out ribbon details complete the collection. Bottega Veneta has unveiled its Fall/Winter 2026 eyewear campaign. The collection continues the house’s exploration of form, material, and signature detail. Spanning both sun and optical silhouettes, the lineup balances sculptural presence with everyday wearability.At the center of the release, the brand reworks two emblematic motifs. The Sardine evolves across p",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -31,14 +31,14 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F13%2Fjames-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fbottega-veneta-fw26-eyewear-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "LISA Turns BAPE’s Iconic Camo Pink for Her ‘Alter Ego’ Persona Kiki",
+      "title": "JW Anderson Opens First New York Flagship in SoHo",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info",
-      "publishedAt": "Mon, 14 Dec 2026 06:29:50 +0000",
-      "summary": "Summary The capsule is built around Kiki, one of the five characters on LISA's 2025 debut solo album 'Alter Ego'An exclusive pink BAPE x LISA CAMO runs through the apparel and accessories, paired with joint branding and artworkBAPE's BABY LISA character takes on Kiki's look, tying the album's world to the label's own cast BAPE and LISA have teamed up on the BAPE x LISA Collection, a capsule that brings the BLACKPINK star's Alter Ego world into the Japanese label's streetwear catalog. The collection is built around Kiki, the pink-haired, mic-toting, Y2K-styled persona among the five characters ",
+      "url": "https://hypebeast.com/2026/12/jw-anderson-opens-first-new-york-flagship-in-soho-announcement",
+      "publishedAt": "Tue, 15 Dec 2026 08:19:00 +0000",
+      "summary": "Summary JW Anderson officially opened its first New York flagship on December 14, 2026, at 138 Wooster Street in SoHoDeveloped alongside Sanchez Benton Architects, the Shaker-inspired interior houses Ready-to-Wear, Accessories, and Home & Garden collectionsThe inaugural curation integrates collectible design and centuries-old antiques alongside works by Willa Wasserman, Walter Price, Glyn Warren Philpot, and Jake Grewal JW Anderson has officially opened its first New York flagship at 138 Wooster Street in SoHo. Unveiled on December 14, 2026, in a neighborhood long defined by artists’ studios a",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -46,36 +46,36 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2FftBAPE-a-bathing-ape-LISA-Alter-Ego-Collaboration-collection-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fjw-anderson-opens-first-new-york-flagship-in-soho-announcement-000.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Palace Skateboards and Winmau Debut Collaborative Holiday 2026 Collection",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/palace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info",
-      "publishedAt": "Mon, 14 Dec 2026 05:33:46 +0000",
-      "summary": "Summary Palace Skateboards and darts brand Winmau have unveiled a collaborative collection for the final delivery of Holiday ‘26Anchored by a high-contrast black and vivid green palette, the lineup spans tournament-inspired apparel alongside co-branded dartboards, darts, and flightsCampaign visuals unite three-time world champion Michael van Gerwen and Palace skater Rory Milanes inside a traditional pub Palace Skateboards has teamed up with leading darts brand Winmau to debut the Palace Winmau collaborative collection for the final delivery of Holiday 2026. Merging traditional sporting aesthet",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend",
-        "runway"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info-00.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "Peak Gorpcore: Introducing LV LVTITUDE, Pharrell Williams’s New Line at Louis Vuitton Menswear",
+      "title": "Samuel Hine and Emma Kate Sayer’s “80s Opulence” NYC Wedding Went From City Hall to a Chinese Restaurant",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/slideshow/peak-gorpcore-introducing-lv-lvtitude-pharrell-williamss-new-line-at-louis-vuitton-menswear",
-      "publishedAt": "Mon, 14 Dec 2026 11:00:00 +0000",
-      "summary": "Pharrell Williams has produced a new line for Louis Vuitton combining the elegant élan of his dandy style with the technical functionalism of gorpcore geeks.",
+      "url": "https://www.vogue.com/slideshow/samuel-hine-and-emma-kate-sayer-wedding",
+      "publishedAt": "Tue, 15 Dec 2026 16:58:16 +0000",
+      "summary": "From the fall 2009 Balenciaga courthouse look to the bespoke Dunhill dinner jacket—and a dance floor DJed by The Dare—the Calvin Klein merchandising director and New York Magazine senior men’s style editor threw a quintessentially New York celebration.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b1af84abad0e7191d6e7e2e/master/pass/LOUIS%20VUITTON%20MEN%E2%80%99S%20LVTITUDE%20SPRING%20SUMMER%20LOOK%206.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b16c1820dfe08c5a9ea7d40/master/pass/16%20cobey%20arner.jpg"
+    },
+    {
+      "title": "Shinya Kozuka Turns TSUCHIYA KABAN Totes Into Hand-Painted Canvases",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/shinyakozuka-tsuchiya-kaban-collab-release-info",
+      "publishedAt": "Tue, 15 Dec 2026 09:12:29 +0000",
+      "summary": "Summary Shinya Kozuka hand-paints each structured leather tote with thick, textured brushstrokes.Offered in black or brown, the bags feature green or blue accents.The collection drops December 19, priced from approx. $550 to $747 USD. Japanese label SHINYAKOZUKA is officially back alongside heritage leathermaker TSUCHIYA KABAN to debut their fifth collaborative release. Stepping away from conventional leather goods, the duo is doubling down on an expressive, art-driven ethos, delivering a collection of hand-painted totes designed to blur the boundary between structured form and abstract painti",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fshinyakozuka-x-tsuchiya-kaban-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
@@ -85,13 +85,13 @@
     "runway"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info",
-    "https://hypebeast.com/2026/12/james-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27",
-    "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info",
-    "https://hypebeast.com/2026/12/palace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info",
-    "https://www.vogue.com/slideshow/peak-gorpcore-introducing-lv-lvtitude-pharrell-williamss-new-line-at-louis-vuitton-menswear"
+    "https://hypebeast.com/2026/12/pharrell-williams-louis-vuittons-lv-lvtitude-ss27-collection-lookbook-release-info",
+    "https://hypebeast.com/2026/12/bottega-veneta-reimagines-signature-motifs-for-fw26-eyewear",
+    "https://hypebeast.com/2026/12/jw-anderson-opens-first-new-york-flagship-in-soho-announcement",
+    "https://www.vogue.com/slideshow/samuel-hine-and-emma-kate-sayer-wedding",
+    "https://hypebeast.com/2026/12/shinyakozuka-tsuchiya-kaban-collab-release-info"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-14T11:32:14.941Z"
+  "createdAt": "2026-12-15T17:36:44.199Z"
 }
