@@ -1,97 +1,95 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "The London Fashion Week Fall/Winter 2027 Schedule Is Here",
+      "title": "Fashion Never Fell Out of Love With Faye Wong",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here",
-      "publishedAt": "Wed, 16 Dec 2026 18:09:09 +0000",
-      "summary": "London Fashion Week SS27 is shaping up to be a lean-but-strong schedule, headlined by Christopher Kane’s Mulberry sophomore collection, McQueen, and old favorite Burberry.",
+      "url": "https://www.vogue.com/article/fashion-never-fell-out-of-love-with-faye-wong",
+      "publishedAt": "Thu, 17 Dec 2026 18:42:24 +0000",
+      "summary": "As Cantopop icon Faye Wong releases her first collection of new music in 23 years, we revisit the style that captivates designers, collectors, and obsessives.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b22ced2bc974c230789be72/master/pass/LFW-SCHEDULE-STORY.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b242ac4fe781bf724f0603f/master/pass/Faye%20Wong%201993%20Hong%20Kong%20performance.jpeg"
     },
     {
-      "title": "Cybex Threw A Listening Party for Berlin's Littlest Music Fans",
-      "sourceName": "Highsnobiety",
-      "url": "https://www.highsnobiety.com/p/cybex-threw-a-listening-party-for-berlins-littlest-music-fans/",
-      "publishedAt": "Wed, 16 Dec 2026 15:35:31 GMT",
-      "summary": "This summer, the child fashion brand dropped its first-ever clothing collection, and now it's back with its second. Made up of denim, knitwear, pullovers, jackets, accessories and functional fabrics, the collection is designed for the whole family, not just the kids.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend",
-        "runway"
-      ],
-      "imageUrl": ""
-    },
-    {
-      "title": "The British Fashion Council, King’s Foundation Unveil Free Studio Space for Emerging&#160;Designers",
-      "sourceName": "WWD",
-      "url": "https://wwd.com/fashion-news/fashion-features/bfc-kings-foundation-free-studio-space-designers-london-1239502595/",
-      "publishedAt": "Wed, 16 Dec 2026 21:10:24 +0000",
-      "summary": "The east London studio marks the first phase of the BFC’s Fashion House initiative, part of the organization’s 2030 strategy and its ongoing support for emerging talent.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "industry",
-        "runway",
-        "brand"
-      ],
-      "imageUrl": ""
-    },
-    {
-      "title": "8 Drops You Don't Want to Miss This Week",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/best-drops-december-week-3-palace-skateboards-kith-columbia",
-      "publishedAt": "Wed, 16 Dec 2026 13:30:16 +0000",
-      "summary": "With another week upon us, we have yet another installment of our product drops series.This week’s lineup kicks off with a triple dose of Palace Skateboards, starting with a Japan-exclusive capsule alongside THE NORTH FACE Purple Label, followed by a darts-inspired collaboration with Winmau and the brand’s latest Holiday 2026 drop. LINKIN PARK and Dickies team up for their first collaborative collection, while Kith and Marvel put Doctor Doom front and center for Avengers: Doomsday. Jacques Marie Mage and Maxfield return with a 50-pair run of the Carmina in Raven, and Columbia marks a decade of",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend",
-        "runway"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fbest-drops-december-week-3-palace-skateboards-kith-columbia-000.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
+      "title": "London Fashion Week's Fall 2027 Schedule Has Arrived",
       "sourceName": "Fashionista",
-      "url": "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2",
-      "publishedAt": "Wed, 16 Dec 2026 13:15:00 GMT",
-      "summary": "Experts explain how new design hires impact the secondhand market, from announcement to runway debut to market.",
+      "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule",
+      "publishedAt": "Thu, 17 Dec 2026 17:30:00 GMT",
+      "summary": "At present, over 60 designers are set to participate.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "trend",
         "brand",
-        "industry",
+        "industry"
+      ],
+      "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMDc4/untitled.jpg?profile=rss"
+    },
+    {
+      "title": "Jennifer Lawrence Nails the Art of Cozy-but-Quirky Accessories",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/jennifer-lawrence-cozy-clashing-accessories-winter",
+      "publishedAt": "Thu, 17 Dec 2026 20:09:27 +0000",
+      "summary": "A jaunty little chapeau meets a well-placed scarf: J.Law's winter style is a masterclass in accessorizing.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b243e415ffd6a230463344b/master/pass/BGUS_3763323_007-1.jpg"
+    },
+    {
+      "title": "Inside Chase and Siegelman Stable’s Founder-Focused Holiday Pop-Up in SoHo",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/inside-chase-siegelman-stables-founder-focused-holiday-popup-soho",
+      "publishedAt": "Thu, 17 Dec 2026 19:32:21 +0000",
+      "summary": "Siegelman Stable is back in SoHo for the holidays. The New York label’s pop-up at 430 W Broadway opened on November 13 and runs through December 23, 2026. This year, it arrives with a new partner, Chase Sapphire Reserve for Business, which is backing a program of events for entrepreneurs during the year's busiest stretch.Founded by Max Siegelman in 2020, the family-owned brand blends harness-racing heritage with contemporary fashion, building its following through limited-edition apparel, sports and cultural partnerships and in-person retail. The SoHo space follows earlier pop-ups in New York ",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Finside-chase-siegelman-stables-founder-focused-holiday-popup-soho-00-1.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Seoul’s Next Wave: Four Emerging Labels Claim Korea’s Highest Fashion Honor at the 2026 THE NEXT K-Fashion Awards",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/seouls-next-wave-four-emerging-labels-claim-koreas-highest-fashion-honor-at-the-2026-the-next-k-fashion-awards",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:14 +0000",
+      "summary": "Every fashion capital has a proving ground for emerging talent — a platform where promising brands take their first steps toward global recognition. In Seoul, that platform is THE NEXT K-Fashion Awards, Korea's leading fashion brand competition and the only one to confer a Presidential Prize. Presented by the Korea Fashion Association in partnership with Korea's Ministry of Trade, Industry and Resources, the 2026 awards took place on December 2, bringing together some 200 industry leaders and concluding with a runway show featuring nine finalists.The competition attracted 203 brands across two",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
         "runway"
       ],
-      "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwNDAz/resale.png?profile=rss"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fseouls-next-wave-four-emerging-labels-claim-koreas-highest-fashion-honor-at-the-2026-the-next-k-fashion-awards-000.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
     "runway",
     "trend",
     "brand",
-    "streetwear",
-    "industry"
+    "industry",
+    "streetwear"
   ],
   "sourceUrls": [
-    "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here",
-    "https://www.highsnobiety.com/p/cybex-threw-a-listening-party-for-berlins-littlest-music-fans/",
-    "https://wwd.com/fashion-news/fashion-features/bfc-kings-foundation-free-studio-space-designers-london-1239502595/",
-    "https://hypebeast.com/2026/12/best-drops-december-week-3-palace-skateboards-kith-columbia",
-    "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2"
+    "https://www.vogue.com/article/fashion-never-fell-out-of-love-with-faye-wong",
+    "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule",
+    "https://www.vogue.com/article/jennifer-lawrence-cozy-clashing-accessories-winter",
+    "https://hypebeast.com/2026/12/inside-chase-siegelman-stables-founder-focused-holiday-popup-soho",
+    "https://hypebeast.com/2026/12/seouls-next-wave-four-emerging-labels-claim-koreas-highest-fashion-honor-at-the-2026-the-next-k-fashion-awards"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-17T03:53:24.375Z"
+  "createdAt": "2026-12-18T03:10:45.741Z"
 }
