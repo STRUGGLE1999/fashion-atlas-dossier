@@ -1,70 +1,29 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Fashion Never Fell Out of Love With Faye Wong",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/fashion-never-fell-out-of-love-with-faye-wong",
-      "publishedAt": "Thu, 17 Dec 2026 18:42:24 +0000",
-      "summary": "As Cantopop icon Faye Wong releases her first collection of new music in 23 years, we revisit the style that captivates designers, collectors, and obsessives.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b242ac4fe781bf724f0603f/master/pass/Faye%20Wong%201993%20Hong%20Kong%20performance.jpeg"
-    },
-    {
-      "title": "London Fashion Week's Fall 2027 Schedule Has Arrived",
+      "title": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
       "sourceName": "Fashionista",
-      "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule",
-      "publishedAt": "Thu, 17 Dec 2026 17:30:00 GMT",
-      "summary": "At present, over 60 designers are set to participate.",
+      "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
+      "publishedAt": "Fri, 18 Dec 2026 16:15:00 GMT",
+      "summary": "Following Paris Fashion Week Men's, the high-fashion runways will take place from Jan. 25-28.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "trend",
         "brand",
-        "industry"
+        "industry",
+        "runway"
       ],
-      "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMDc4/untitled.jpg?profile=rss"
+      "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjAw/georges-hobeika-runway-paris-fashion-week-haute-couture-fall-winter-2026-2027.jpg?profile=rss&x=50&y=17"
     },
     {
-      "title": "Jennifer Lawrence Nails the Art of Cozy-but-Quirky Accessories",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/jennifer-lawrence-cozy-clashing-accessories-winter",
-      "publishedAt": "Thu, 17 Dec 2026 20:09:27 +0000",
-      "summary": "A jaunty little chapeau meets a well-placed scarf: J.Law's winter style is a masterclass in accessorizing.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b243e415ffd6a230463344b/master/pass/BGUS_3763323_007-1.jpg"
-    },
-    {
-      "title": "Inside Chase and Siegelman Stable’s Founder-Focused Holiday Pop-Up in SoHo",
+      "title": "New Arrivals From HBX: Paly",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/inside-chase-siegelman-stables-founder-focused-holiday-popup-soho",
-      "publishedAt": "Thu, 17 Dec 2026 19:32:21 +0000",
-      "summary": "Siegelman Stable is back in SoHo for the holidays. The New York label’s pop-up at 430 W Broadway opened on November 13 and runs through December 23, 2026. This year, it arrives with a new partner, Chase Sapphire Reserve for Business, which is backing a program of events for entrepreneurs during the year's busiest stretch.Founded by Max Siegelman in 2020, the family-owned brand blends harness-racing heritage with contemporary fashion, building its following through limited-edition apparel, sports and cultural partnerships and in-person retail. The SoHo space follows earlier pop-ups in New York ",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Finside-chase-siegelman-stables-founder-focused-holiday-popup-soho-00-1.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "Seoul’s Next Wave: Four Emerging Labels Claim Korea’s Highest Fashion Honor at the 2026 THE NEXT K-Fashion Awards",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/seouls-next-wave-four-emerging-labels-claim-koreas-highest-fashion-honor-at-the-2026-the-next-k-fashion-awards",
-      "publishedAt": "Thu, 17 Dec 2026 17:00:14 +0000",
-      "summary": "Every fashion capital has a proving ground for emerging talent — a platform where promising brands take their first steps toward global recognition. In Seoul, that platform is THE NEXT K-Fashion Awards, Korea's leading fashion brand competition and the only one to confer a Presidential Prize. Presented by the Korea Fashion Association in partnership with Korea's Ministry of Trade, Industry and Resources, the 2026 awards took place on December 2, bringing together some 200 industry leaders and concluding with a runway show featuring nine finalists.The competition attracted 203 brands across two",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
+      "publishedAt": "Fri, 18 Dec 2026 22:49:15 +0000",
+      "summary": "Brand Information: Paly Hollywood is a Los Angeles-based streetwear label founded in 2020 by actor James Franco and designer Kyle Lindgren. Drawing from the hidden side of Hollywood, the brand blends DIY punk with cinematic storytelling featuring hand-distressed, vintage-washed graphics and imperfect hand-worked details. Paly creates raw and rebellious pieces that easily fit in your streetwear collection.Price Range: $285.00 USD - $1,450.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -72,24 +31,66 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fseouls-next-wave-four-emerging-labels-claim-koreas-highest-fashion-honor-at-the-2026-the-next-k-fashion-awards-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Ftalmadge-tee-product-1-670b2ff1_1797634141.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Gigi Hadid Joins the Red Boot Brigade",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/red-boots-winter-trend",
+      "publishedAt": "Fri, 18 Dec 2026 21:07:28 +0000",
+      "summary": "From Princess Diana to Gigi Hadid, the red boot has long had a fashionable following. Here’s how the street style set is wearing it now.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b23f1d46af4e39c4ce9a9a5/master/pass/2309793346"
+    },
+    {
+      "title": "In ‘Clarissa,’ the Fabrics Spin Tales of Their Own",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/clarissa-costumes-eniola-dawodu",
+      "publishedAt": "Fri, 18 Dec 2026 15:47:23 +0000",
+      "summary": "Filmmakers Chuko Esiri and Arie Esiri sought out a crew of Nigerian collaborators for the film, including costume designer Eniola Dawodu, who borrowed from both archival and contemporary Nigerian fashion.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b254c7d6188402522aa45b6/master/pass/CLARISSA%20-%20(11.3.26)%20STILL%2019_16x9.jpg"
+    },
+    {
+      "title": "By Malene Birger Pre-Fall 2027",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
+      "publishedAt": "Sat, 19 Dec 2026 03:02:30 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6afd77137cef98fe8a89a41b/master/pass/00001-by-malene-birger-pre-fall-2027-credit-brand.jpg"
     }
   ],
   "trendTags": [
-    "runway",
     "trend",
     "brand",
     "industry",
+    "runway",
     "streetwear"
   ],
   "sourceUrls": [
-    "https://www.vogue.com/article/fashion-never-fell-out-of-love-with-faye-wong",
-    "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule",
-    "https://www.vogue.com/article/jennifer-lawrence-cozy-clashing-accessories-winter",
-    "https://hypebeast.com/2026/12/inside-chase-siegelman-stables-founder-focused-holiday-popup-soho",
-    "https://hypebeast.com/2026/12/seouls-next-wave-four-emerging-labels-claim-koreas-highest-fashion-honor-at-the-2026-the-next-k-fashion-awards"
+    "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
+    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
+    "https://www.vogue.com/article/red-boots-winter-trend",
+    "https://www.vogue.com/article/clarissa-costumes-eniola-dawodu",
+    "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-18T03:10:45.741Z"
+  "createdAt": "2026-12-19T03:04:10.341Z"
 }
