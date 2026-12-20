@@ -1,29 +1,42 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
-      "sourceName": "Fashionista",
-      "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
-      "publishedAt": "Fri, 18 Dec 2026 16:15:00 GMT",
-      "summary": "Following Paris Fashion Week Men's, the high-fashion runways will take place from Jan. 25-28.",
+      "title": "Blake Lively’s Winter Handbags Are Not for the Faint of Heart",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/blake-lively-winter-handbags-are-not-for-the-faint-of-heart-2026-12-19",
+      "publishedAt": "Sat, 19 Dec 2026 18:04:52 +0000",
+      "summary": "Come rain, shine, and a New York cold snap, Blake Lively is taking her covetable collection of suede Hermès bags out for a spin.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
+        "runway",
         "trend",
-        "brand",
-        "industry",
-        "runway"
+        "brand"
       ],
-      "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjAw/georges-hobeika-runway-paris-fashion-week-haute-couture-fall-winter-2026-2027.jpg?profile=rss&x=50&y=17"
+      "imageUrl": "https://assets.vogue.com/photos/6b26c6928ad25c548ba692f0/master/pass/2309912879"
     },
     {
-      "title": "New Arrivals From HBX: Paly",
+      "title": "New Arrivals From HBX: Human Made",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
-      "publishedAt": "Fri, 18 Dec 2026 22:49:15 +0000",
-      "summary": "Brand Information: Paly Hollywood is a Los Angeles-based streetwear label founded in 2020 by actor James Franco and designer Kyle Lindgren. Drawing from the hidden side of Hollywood, the brand blends DIY punk with cinematic storytelling featuring hand-distressed, vintage-washed graphics and imperfect hand-worked details. Paly creates raw and rebellious pieces that easily fit in your streetwear collection.Price Range: $285.00 USD - $1,450.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12",
+      "publishedAt": "Sat, 19 Dec 2026 16:33:56 +0000",
+      "summary": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with excellent craftsmanship and unique graphics. Based on a casual American style, the brand has a wide range of tastes including workwear, military, sports, outdoor, and classic. Combined with a variety of streetwear, HUMAN MADE definitely has something tailor-made for you.Price Range: $15.00 USD - $1,165.00 USDWhere to Buy: Avail",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpolar-bear-fleece-jacket-beige-product-1-0d3d14a8_1797697862.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
+      "publishedAt": "Sat, 19 Dec 2026 16:29:30 +0000",
+      "summary": "Summary Jacques Marie Mage reinterprets Julian’s glasses and the Korova Milk Bar’s lettering across two limited-edition framesThe Ludovico and Moloko Velocet are available to pre-order for $1,190 USD each One of the smallest details in Jacques Marie Mage’s new eyewear collection comes from a bedspread. Look closely at the arms of the Ludovico and you’ll find the pattern from Alex DeLarge’s duvet in Stanley Kubrick’s 1971 film A Clockwork Orange engraved into the metal beneath the acetate.The glasses themselves belong to another character. For the Ludovico, the label took its cues from the thic",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -31,66 +44,52 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Ftalmadge-tee-product-1-670b2ff1_1797634141.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fjmm-clockwork-orange-home.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Gigi Hadid Joins the Red Boot Brigade",
+      "title": "What Emily Should Actually Wear in Paris, According to the Street-Style Set",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/red-boots-winter-trend",
-      "publishedAt": "Fri, 18 Dec 2026 21:07:28 +0000",
-      "summary": "From Princess Diana to Gigi Hadid, the red boot has long had a fashionable following. Here’s how the street style set is wearing it now.",
+      "url": "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
+      "publishedAt": "Sat, 19 Dec 2026 11:00:00 +0000",
+      "summary": "Emily in Paris is coming to an end. Here, some cues she could take from the locals.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b23f1d46af4e39c4ce9a9a5/master/pass/2309793346"
+      "imageUrl": "https://assets.vogue.com/photos/6a4ee110438d3b33f984fa0d/master/pass/PARISCOUTUREFW26_STREETSTYLE_DAY3_PHILOH_26.jpg"
     },
     {
-      "title": "In ‘Clarissa,’ the Fabrics Spin Tales of Their Own",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/clarissa-costumes-eniola-dawodu",
-      "publishedAt": "Fri, 18 Dec 2026 15:47:23 +0000",
-      "summary": "Filmmakers Chuko Esiri and Arie Esiri sought out a crew of Nigerian collaborators for the film, including costume designer Eniola Dawodu, who borrowed from both archival and contemporary Nigerian fashion.",
+      "title": "MASSES Looks to a Rare 1930s Grizzly Jacket for Its New Year Drop",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info",
+      "publishedAt": "Sat, 19 Dec 2026 09:51:06 +0000",
+      "summary": "Summary MASSES revisits a vintage Grizzly jacket with thick shearling panels and a checked wool liningThe eight-piece drop arrives January 2, 2027 and includes a custom Vanson Leathers TJV The starting point for MASSES’ New Year collection was a 1930s Grizzly jacket reportedly worth more than ¥10 million. For its January 2 drop, the Tokyo label got its hands on the vintage piece and studied how it was put together.Two broad panels of tan shearling cover most of the front, leaving a narrow strip of black leather visible down the button placket. A checked wool lining peeks out from under the col",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "runway",
+        "streetwear",
+        "brand",
         "trend",
-        "brand"
+        "runway"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b254c7d6188402522aa45b6/master/pass/CLARISSA%20-%20(11.3.26)%20STILL%2019_16x9.jpg"
-    },
-    {
-      "title": "By Malene Birger Pre-Fall 2027",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
-      "publishedAt": "Sat, 19 Dec 2026 03:02:30 +0000",
-      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6afd77137cef98fe8a89a41b/master/pass/00001-by-malene-birger-pre-fall-2027-credit-brand.jpg"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fmasses-grizzly-jacket-2027.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
+    "runway",
     "trend",
     "brand",
-    "industry",
-    "runway",
     "streetwear"
   ],
   "sourceUrls": [
-    "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
-    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
-    "https://www.vogue.com/article/red-boots-winter-trend",
-    "https://www.vogue.com/article/clarissa-costumes-eniola-dawodu",
-    "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger"
+    "https://www.vogue.com/article/blake-lively-winter-handbags-are-not-for-the-faint-of-heart-2026-12-19",
+    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12",
+    "https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
+    "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
+    "https://hypebeast.com/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-19T03:04:10.341Z"
+  "createdAt": "2026-12-20T02:49:29.811Z"
 }
