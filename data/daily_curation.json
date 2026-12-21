@@ -1,42 +1,28 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Blake Lively’s Winter Handbags Are Not for the Faint of Heart",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/blake-lively-winter-handbags-are-not-for-the-faint-of-heart-2026-12-19",
-      "publishedAt": "Sat, 19 Dec 2026 18:04:52 +0000",
-      "summary": "Come rain, shine, and a New York cold snap, Blake Lively is taking her covetable collection of suede Hermès bags out for a spin.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b26c6928ad25c548ba692f0/master/pass/2309912879"
-    },
-    {
-      "title": "New Arrivals From HBX: Human Made",
+      "title": "Gallery HBX Puts Archival Raf Simons and Maison Martin Margiela Side by Side in Hong Kong",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12",
-      "publishedAt": "Sat, 19 Dec 2026 16:33:56 +0000",
-      "summary": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with excellent craftsmanship and unique graphics. Based on a casual American style, the brand has a wide range of tastes including workwear, military, sports, outdoor, and classic. Combined with a variety of streetwear, HUMAN MADE definitely has something tailor-made for you.Price Range: $15.00 USD - $1,165.00 USDWhere to Buy: Avail",
+      "url": "https://hypebeast.com/2026/12/gallery-hbx-belowground-hong-kong-raf-simons-maison-martin-margiela-archive",
+      "publishedAt": "Sun, 20 Dec 2026 08:07:25 +0000",
+      "summary": "SummaryGallery HBX has opened a temporary extension at BELOWGROUND in Hong KongThe selection pairs archival fashion with an expanded womenswear offeringTwo eras of Margiela share a floor at Gallery HBX in Hong Kong. Pieces from the Maison Martin Margiela Artisanal line sit alongside a contemporary womenswear selection that includes Maison Margiela, Marni, R13 and TOTEME.Gallery HBX, part of Hypebeast’s retail business, has opened a temporary extension at BELOWGROUND. The edit brings together two chapters of Raf Simons’ career, too. There’s work from his namesake label as well as Calvin Klein 2",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
         "brand",
         "trend"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpolar-bear-fleece-jacket-beige-product-1-0d3d14a8_1797697862.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fgallery-hbx-frontal-dec20.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
+      "title": "New Arrivals From HBX: Paly",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
-      "publishedAt": "Sat, 19 Dec 2026 16:29:30 +0000",
-      "summary": "Summary Jacques Marie Mage reinterprets Julian’s glasses and the Korova Milk Bar’s lettering across two limited-edition framesThe Ludovico and Moloko Velocet are available to pre-order for $1,190 USD each One of the smallest details in Jacques Marie Mage’s new eyewear collection comes from a bedspread. Look closely at the arms of the Ludovico and you’ll find the pattern from Alex DeLarge’s duvet in Stanley Kubrick’s 1971 film A Clockwork Orange engraved into the metal beneath the acetate.The glasses themselves belong to another character. For the Ludovico, the label took its cues from the thic",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
+      "publishedAt": "Fri, 18 Dec 2026 22:49:15 +0000",
+      "summary": "Brand Information: Paly Hollywood is a Los Angeles-based streetwear label founded in 2020 by actor James Franco and designer Kyle Lindgren. Drawing from the hidden side of Hollywood, the brand blends DIY punk with cinematic storytelling featuring hand-distressed, vintage-washed graphics and imperfect hand-worked details. Paly creates raw and rebellious pieces that easily fit in your streetwear collection.Price Range: $285.00 USD - $1,450.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -44,28 +30,43 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fjmm-clockwork-orange-home.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Ftalmadge-tee-product-1-670b2ff1_1797634141.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "What Emily Should Actually Wear in Paris, According to the Street-Style Set",
+      "title": "Palace and Oakley Are Heading Back to the Slopes",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser",
+      "publishedAt": "Sun, 20 Dec 2026 16:28:20 +0000",
+      "summary": "Summary Palace and Oakley teased a camouflage puffer and matching snow pantsThe teaser reveals neither a release date nor prices for the collection Palace Skateboards and Oakley have teased their return to the slopes with a single photograph. Shot from behind, it shows a camouflage puffer with Oakley’s white Ellipse spanning the back and the Palace wordmark tucked just below it.View the teaser on Palace’s InstagramThe puffer pairs an olive hood and shoulder panel with a mix of rust, tan and brown camouflage. On the snow pants, the colors switch places. Solid olive takes up most of the leg, wit",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fpalace-oakley-camo-snow-00.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Here’s Where Vogue Editors Are Traveling This Winter",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
-      "publishedAt": "Sat, 19 Dec 2026 11:00:00 +0000",
-      "summary": "Emily in Paris is coming to an end. Here, some cues she could take from the locals.",
+      "url": "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
+      "publishedAt": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "summary": "From the Alps to Upstate New York, Vogue editors have quite the varied winter travel itineraries—here, 12 ideas to steal for your own trips.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6a4ee110438d3b33f984fa0d/master/pass/PARISCOUTUREFW26_STREETSTYLE_DAY3_PHILOH_26.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b257ca594f323da9c9e943c/master/pass/1090072400"
     },
     {
-      "title": "MASSES Looks to a Rare 1930s Grizzly Jacket for Its New Year Drop",
+      "title": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info",
-      "publishedAt": "Sat, 19 Dec 2026 09:51:06 +0000",
-      "summary": "Summary MASSES revisits a vintage Grizzly jacket with thick shearling panels and a checked wool liningThe eight-piece drop arrives January 2, 2027 and includes a custom Vanson Leathers TJV The starting point for MASSES’ New Year collection was a 1930s Grizzly jacket reportedly worth more than ¥10 million. For its January 2 drop, the Tokyo label got its hands on the vintage piece and studied how it was put together.Two broad panels of tan shearling cover most of the front, leaving a narrow strip of black leather visible down the button placket. A checked wool lining peeks out from under the col",
+      "url": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
+      "publishedAt": "Sat, 19 Dec 2026 04:57:38 +0000",
+      "summary": "Summary Elijah Wood fronts Kith’s campaign celebrating 25 years of The Fellowship of the RingThe collection includes a made-to-order 18-karat gold ring by Greg Yüna and a Sauron incense holderThe drop arrives December 21 through Kith’s Monday Program Elijah Wood has the One Ring back in his hands. Look closely at his jacket in Kith’s new campaign and you’ll spot a row of hobbits peering out just above the hem.The portraits arrive the same week Wood appeared as Frodo in the first teaser for The Hunt for Gollum. For Kith, though, the occasion is a trip back to the start of Peter Jackson’s trilog",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -73,23 +74,23 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fmasses-grizzly-jacket-2027.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fkith-elijah-wood-lotr-cover-up5-00.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
-    "runway",
-    "trend",
+    "streetwear",
     "brand",
-    "streetwear"
+    "trend",
+    "runway"
   ],
   "sourceUrls": [
-    "https://www.vogue.com/article/blake-lively-winter-handbags-are-not-for-the-faint-of-heart-2026-12-19",
-    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12",
-    "https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
-    "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
-    "https://hypebeast.com/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info"
+    "https://hypebeast.com/2026/12/gallery-hbx-belowground-hong-kong-raf-simons-maison-martin-margiela-archive",
+    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
+    "https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser",
+    "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
+    "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-20T02:49:29.811Z"
+  "createdAt": "2026-12-21T03:05:33.600Z"
 }
