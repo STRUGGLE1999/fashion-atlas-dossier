@@ -1,28 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Gallery HBX Puts Archival Raf Simons and Maison Martin Margiela Side by Side in Hong Kong",
+      "title": "The North Face Purple Label Pairs a Down Jacket With Denim Shorts for SS27",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/gallery-hbx-belowground-hong-kong-raf-simons-maison-martin-margiela-archive",
-      "publishedAt": "Sun, 20 Dec 2026 08:07:25 +0000",
-      "summary": "SummaryGallery HBX has opened a temporary extension at BELOWGROUND in Hong KongThe selection pairs archival fashion with an expanded womenswear offeringTwo eras of Margiela share a floor at Gallery HBX in Hong Kong. Pieces from the Maison Martin Margiela Artisanal line sit alongside a contemporary womenswear selection that includes Maison Margiela, Marni, R13 and TOTEME.Gallery HBX, part of Hypebeast’s retail business, has opened a temporary extension at BELOWGROUND. The edit brings together two chapters of Raf Simons’ career, too. There’s work from his namesake label as well as Calvin Klein 2",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fgallery-hbx-frontal-dec20.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "New Arrivals From HBX: Paly",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
-      "publishedAt": "Fri, 18 Dec 2026 22:49:15 +0000",
-      "summary": "Brand Information: Paly Hollywood is a Los Angeles-based streetwear label founded in 2020 by actor James Franco and designer Kyle Lindgren. Drawing from the hidden side of Hollywood, the brand blends DIY punk with cinematic storytelling featuring hand-distressed, vintage-washed graphics and imperfect hand-worked details. Paly creates raw and rebellious pieces that easily fit in your streetwear collection.Price Range: $285.00 USD - $1,450.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast",
+      "url": "https://hypebeast.com/2026/12/the-north-face-purple-label-ss27-mountain-ivy-collection-lookbook",
+      "publishedAt": "Mon, 21 Dec 2026 11:44:08 +0000",
+      "summary": "Summary The North Face Purple Label presents 14 men’s looks for Spring/Summer 2027.The latest “Mountain Ivy” collection pairs a red down jacket with denim shorts and boat shoes.nanamica lists the Field Down Jacket and the 65/35 Mountain Parka at ¥49,500 JPY each. The North Face Purple Label has a suggestion for the stretch of spring when it’s still cold enough for a down jacket but warm enough for shorts. In its Spring/Summer 2027 men’s lookbook, the Japanese label rolls up the sleeves of a bright red, collarless puffer to show the denim shirt underneath. A pair of dark denim shorts falls just",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -30,43 +16,56 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Ftalmadge-tee-product-1-670b2ff1_1797634141.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fthe-north-face-purple-label-ss27-mountain-ivy-collection-lookbook-blue-stroll-coat-00.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Palace and Oakley Are Heading Back to the Slopes",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser",
-      "publishedAt": "Sun, 20 Dec 2026 16:28:20 +0000",
-      "summary": "Summary Palace and Oakley teased a camouflage puffer and matching snow pantsThe teaser reveals neither a release date nor prices for the collection Palace Skateboards and Oakley have teased their return to the slopes with a single photograph. Shot from behind, it shows a camouflage puffer with Oakley’s white Ellipse spanning the back and the Palace wordmark tucked just below it.View the teaser on Palace’s InstagramThe puffer pairs an olive hood and shoulder panel with a mix of rust, tan and brown camouflage. On the snow pants, the colors switch places. Solid olive takes up most of the leg, wit",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend",
-        "runway"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fpalace-oakley-camo-snow-00.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "Here’s Where Vogue Editors Are Traveling This Winter",
+      "title": "Margot Robbie Is Bringing This Summery Shoe Trend Into Winter 2027",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
-      "publishedAt": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "summary": "From the Alps to Upstate New York, Vogue editors have quite the varied winter travel itineraries—here, 12 ideas to steal for your own trips.",
+      "url": "https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21",
+      "publishedAt": "Mon, 21 Dec 2026 15:41:54 +0000",
+      "summary": "Even in a top-notch winter ’fit, Margot Robbie still found a way to incorporate her summery style with this trendy shoe.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b257ca594f323da9c9e943c/master/pass/1090072400"
+      "imageUrl": "https://assets.vogue.com/photos/6b293d33e1fcaf8eb91391ca/master/pass/BGUS_3765114_002.jpg"
     },
     {
-      "title": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
+      "title": "Pierpaolo Piccioli Is a Great Designer. Just Not For Balenciaga.",
+      "sourceName": "Highsnobiety",
+      "url": "https://www.highsnobiety.com/p/pierpaolo-piccioli-balenciaga-retrospective/",
+      "publishedAt": "Mon, 21 Dec 2026 23:23:12 GMT",
+      "summary": "Pierpaolo Piccioli is one of the few designers maintaining the fantasy behind fashion, which makes his Balenciaga a fascinating study in timing.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend"
+      ],
+      "imageUrl": ""
+    },
+    {
+      "title": "Kylie Jenner Adds an Unexpected Twist to the Holiday Party LBD",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/kylie-jenner-unexpected-twist-holiday-party-lbd-2026-12-21",
+      "publishedAt": "Mon, 21 Dec 2026 18:25:06 +0000",
+      "summary": "While Kylie Jenner has embraced New York style with aplomb, it’s the black satin minidress and the sneakily see-through shoe that put the cap on her East Coast jaunt.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b296667f29406a3dc7e11a6/master/pass/BGUS_3765170_006.jpg"
+    },
+    {
+      "title": "BAPE and Godzilla Reunite After 10 Years for a Japan-Exclusive Drop",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
-      "publishedAt": "Sat, 19 Dec 2026 04:57:38 +0000",
-      "summary": "Summary Elijah Wood fronts Kith’s campaign celebrating 25 years of The Fellowship of the RingThe collection includes a made-to-order 18-karat gold ring by Greg Yüna and a Sauron incense holderThe drop arrives December 21 through Kith’s Monday Program Elijah Wood has the One Ring back in his hands. Look closely at his jacket in Kith’s new campaign and you’ll spot a row of hobbits peering out just above the hem.The portraits arrive the same week Wood appeared as Frodo in the first teaser for The Hunt for Gollum. For Kith, though, the occasion is a trip back to the start of Peter Jackson’s trilog",
+      "url": "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info",
+      "publishedAt": "Mon, 21 Dec 2026 15:32:46 +0000",
+      "summary": "BAPE and Godzilla are back together for the first time in a decade with two graphic tees. One brings back a BABY MILO illustration from the duo’s 2016 collection, while the other borrows the key art from Godzilla Minus Zero. The Japan-exclusive capsule arrives December 26.Look closely at the Photo APE HEAD tee and you’ll see two profiles facing opposite directions. Godzilla emerges from the back of BAPE’s signature silhouette, jaws open, with the film’s brushstroke “G” curling across the lower half of the print.On the other tee, BABY MILO still rides on Godzilla’s back, peering over the kaiju’",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -74,7 +73,7 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fkith-elijah-wood-lotr-cover-up5-00.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fbape-godzilla-minus-zero-japan-2026-00.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
@@ -84,13 +83,13 @@
     "runway"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/12/gallery-hbx-belowground-hong-kong-raf-simons-maison-martin-margiela-archive",
-    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
-    "https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser",
-    "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
-    "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info"
+    "https://hypebeast.com/2026/12/the-north-face-purple-label-ss27-mountain-ivy-collection-lookbook",
+    "https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21",
+    "https://www.highsnobiety.com/p/pierpaolo-piccioli-balenciaga-retrospective/",
+    "https://www.vogue.com/article/kylie-jenner-unexpected-twist-holiday-party-lbd-2026-12-21",
+    "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-21T03:05:33.600Z"
+  "createdAt": "2026-12-22T04:50:43.482Z"
 }
