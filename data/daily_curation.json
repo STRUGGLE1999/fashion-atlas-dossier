@@ -1,14 +1,43 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "The North Face Purple Label Pairs a Down Jacket With Denim Shorts for SS27",
+      "title": "My Sunday Ski: A London-Based, Fashion-Forward Skiwear Brand",
+      "sourceName": "Fashionista",
+      "url": "https://fashionista.com/2026/12/my-sunday-ski-skiwear-brand",
+      "publishedAt": "Tue, 22 Dec 2026 15:30:00 GMT",
+      "summary": "The label is \"redefining slope style through couture-inspired silhouettes and functional design.\"",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "trend",
+        "brand",
+        "industry",
+        "runway"
+      ],
+      "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjg2/my-sunday-ski.jpg?profile=rss"
+    },
+    {
+      "title": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date",
+      "publishedAt": "Tue, 22 Dec 2026 20:00:00 +0000",
+      "summary": "The two couples linked up for dinner at Casa Tua in Aspen—all wearing their individual takes on wintery fashion, of course.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b2a9bc6c8825acbd8faad7c/master/pass/BGUS_3764698_014-1.jpg"
+    },
+    {
+      "title": "Nariaki Obukuro x SSZ x BEAMS T Release First Triple Collaboration",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/the-north-face-purple-label-ss27-mountain-ivy-collection-lookbook",
-      "publishedAt": "Mon, 21 Dec 2026 11:44:08 +0000",
-      "summary": "Summary The North Face Purple Label presents 14 men’s looks for Spring/Summer 2027.The latest “Mountain Ivy” collection pairs a red down jacket with denim shorts and boat shoes.nanamica lists the Field Down Jacket and the 65/35 Mountain Parka at ¥49,500 JPY each. The North Face Purple Label has a suggestion for the stretch of spring when it’s still cold enough for a down jacket but warm enough for shorts. In its Spring/Summer 2027 men’s lookbook, the Japanese label rolls up the sleeves of a bright red, collarless puffer to show the denim shirt underneath. A pair of dark denim shorts falls just",
+      "url": "https://hypebeast.com/2026/12/obukuro-nariaki-ssz-beams-t-collabo-release-info",
+      "publishedAt": "Wed, 23 Dec 2026 03:14:46 +0000",
+      "summary": "Approaching its 50th anniversary, BEAMS has announced its first triple collaboration with musician Nariaki Obukuro, SSZ, and BEAMS T. The resulting six-piece capsule collection is set to be released.For this collection, Nariaki Obukuro's unique worldview is expressed from the distinct perspectives of each label. SSZ brings three pieces that capture Obukuro's blend of elegance and street sensibility. The jacket ($260) and pants ($240) adopt a somewhat slimmer, more formal silhouette, departing from the voluminous fit typical of SSZ. Additionally, the plaid shirt ($165) reflects a specific reque",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -16,80 +45,53 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fthe-north-face-purple-label-ss27-mountain-ivy-collection-lookbook-blue-stroll-coat-00.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fobukuro-nariaki-ssz-beams-t-collabo-release-info-ft.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Margot Robbie Is Bringing This Summery Shoe Trend Into Winter 2027",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21",
-      "publishedAt": "Mon, 21 Dec 2026 15:41:54 +0000",
-      "summary": "Even in a top-notch winter ’fit, Margot Robbie still found a way to incorporate her summery style with this trendy shoe.",
+      "title": "Elsie Hewitt Goes Retro in &#8217;60s Style Reformation&#160;Dress",
+      "sourceName": "WWD",
+      "url": "https://wwd.com/pop-culture/celebrity-news/elsie-hewitt-retro-reformation-dress-nyc-1239510656/",
+      "publishedAt": "Tue, 22 Dec 2026 23:17:36 +0000",
+      "summary": "The model and actress stepped out in New York City’s Chelsea district this weekend modeling a bit of a throwback ensemble.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
+        "industry",
         "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b293d33e1fcaf8eb91391ca/master/pass/BGUS_3765114_002.jpg"
-    },
-    {
-      "title": "Pierpaolo Piccioli Is a Great Designer. Just Not For Balenciaga.",
-      "sourceName": "Highsnobiety",
-      "url": "https://www.highsnobiety.com/p/pierpaolo-piccioli-balenciaga-retrospective/",
-      "publishedAt": "Mon, 21 Dec 2026 23:23:12 GMT",
-      "summary": "Pierpaolo Piccioli is one of the few designers maintaining the fantasy behind fashion, which makes his Balenciaga a fascinating study in timing.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
         "brand",
         "trend"
       ],
       "imageUrl": ""
     },
     {
-      "title": "Kylie Jenner Adds an Unexpected Twist to the Holiday Party LBD",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/kylie-jenner-unexpected-twist-holiday-party-lbd-2026-12-21",
-      "publishedAt": "Mon, 21 Dec 2026 18:25:06 +0000",
-      "summary": "While Kylie Jenner has embraced New York style with aplomb, it’s the black satin minidress and the sneakily see-through shoe that put the cap on her East Coast jaunt.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b296667f29406a3dc7e11a6/master/pass/BGUS_3765170_006.jpg"
-    },
-    {
-      "title": "BAPE and Godzilla Reunite After 10 Years for a Japan-Exclusive Drop",
+      "title": "New Era Makes Holiday Gifting Effortless With League-Wide Headwear & Apparel",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info",
-      "publishedAt": "Mon, 21 Dec 2026 15:32:46 +0000",
-      "summary": "BAPE and Godzilla are back together for the first time in a decade with two graphic tees. One brings back a BABY MILO illustration from the duo’s 2016 collection, while the other borrows the key art from Godzilla Minus Zero. The Japan-exclusive capsule arrives December 26.Look closely at the Photo APE HEAD tee and you’ll see two profiles facing opposite directions. Godzilla emerges from the back of BAPE’s signature silhouette, jaws open, with the film’s brushstroke “G” curling across the lower half of the print.On the other tee, BABY MILO still rides on Godzilla’s back, peering over the kaiju’",
+      "url": "https://hypebeast.com/2026/12/new-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel",
+      "publishedAt": "Tue, 22 Dec 2026 15:00:45 +0000",
+      "summary": "With the holiday season in full swing, the New Era Gift Shop has rolled out a seasonal lineup covering every style, budget, and fanbase across the MLB, NBA, NFL, and NHL.In the \"Gifts for Him\" section, the focus is on rich textures and worn-in finishes. Standout headwear includes the New York Yankees Washed Black Corduroy 19TWENTY and Seattle SuperSonics Washed New Olive Corduroy 19TWENTY, both detailed with distressed visors, gray undervisors, and rear D-ring closures. For a cleaner finish, the New York Rangers Washed Black Nylon 19TWENTY Snapback brings a subtle sheen, while the New York Yan",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
         "brand",
-        "trend",
-        "runway"
+        "trend"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fbape-godzilla-minus-zero-japan-2026-00.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fnew-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel-00.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
-    "streetwear",
-    "brand",
     "trend",
-    "runway"
+    "brand",
+    "industry",
+    "runway",
+    "streetwear"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/12/the-north-face-purple-label-ss27-mountain-ivy-collection-lookbook",
-    "https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21",
-    "https://www.highsnobiety.com/p/pierpaolo-piccioli-balenciaga-retrospective/",
-    "https://www.vogue.com/article/kylie-jenner-unexpected-twist-holiday-party-lbd-2026-12-21",
-    "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info"
+    "https://fashionista.com/2026/12/my-sunday-ski-skiwear-brand",
+    "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date",
+    "https://hypebeast.com/2026/12/obukuro-nariaki-ssz-beams-t-collabo-release-info",
+    "https://wwd.com/pop-culture/celebrity-news/elsie-hewitt-retro-reformation-dress-nyc-1239510656/",
+    "https://hypebeast.com/2026/12/new-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-22T04:50:43.482Z"
+  "createdAt": "2026-12-23T03:59:42.548Z"
 }
