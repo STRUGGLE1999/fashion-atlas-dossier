@@ -1,43 +1,14 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "My Sunday Ski: A London-Based, Fashion-Forward Skiwear Brand",
-      "sourceName": "Fashionista",
-      "url": "https://fashionista.com/2026/12/my-sunday-ski-skiwear-brand",
-      "publishedAt": "Tue, 22 Dec 2026 15:30:00 GMT",
-      "summary": "The label is \"redefining slope style through couture-inspired silhouettes and functional design.\"",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "trend",
-        "brand",
-        "industry",
-        "runway"
-      ],
-      "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjg2/my-sunday-ski.jpg?profile=rss"
-    },
-    {
-      "title": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date",
-      "publishedAt": "Tue, 22 Dec 2026 20:00:00 +0000",
-      "summary": "The two couples linked up for dinner at Casa Tua in Aspen—all wearing their individual takes on wintery fashion, of course.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b2a9bc6c8825acbd8faad7c/master/pass/BGUS_3764698_014-1.jpg"
-    },
-    {
-      "title": "Nariaki Obukuro x SSZ x BEAMS T Release First Triple Collaboration",
+      "title": "New Arrivals From HBX: Rick Owens",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/obukuro-nariaki-ssz-beams-t-collabo-release-info",
-      "publishedAt": "Wed, 23 Dec 2026 03:14:46 +0000",
-      "summary": "Approaching its 50th anniversary, BEAMS has announced its first triple collaboration with musician Nariaki Obukuro, SSZ, and BEAMS T. The resulting six-piece capsule collection is set to be released.For this collection, Nariaki Obukuro's unique worldview is expressed from the distinct perspectives of each label. SSZ brings three pieces that capture Obukuro's blend of elegance and street sensibility. The jacket ($260) and pants ($240) adopt a somewhat slimmer, more formal silhouette, departing from the voluminous fit typical of SSZ. Additionally, the plaid shirt ($165) reflects a specific reque",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-rick-owens-7",
+      "publishedAt": "Wed, 23 Dec 2026 15:08:38 +0000",
+      "summary": "Brand Information: California-born, Paris-based designer Rick Owens founded his namesake line in 1994. Owens reinterpreted luxury wear by infusing a dark elegance into his designs. A year after his first Vogue-sponsored runway show in New York, Rick Owens won the 2002 CFDA New Talent Award, further solidifying his vision for comfort through draped silhouettes. Rick Owen's dark gothic couture remains critically acclaimed and has generated an intense cult following in the underground glam rock and grunge communities all through the world.Price Range: $175.00 USD - $4,345.00 USDWhere to Buy: Avai",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -45,53 +16,83 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fobukuro-nariaki-ssz-beams-t-collabo-release-info-ft.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fshort-level-ls-t-1-black-product-1-25ed0733_1798038421.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Elsie Hewitt Goes Retro in &#8217;60s Style Reformation&#160;Dress",
-      "sourceName": "WWD",
-      "url": "https://wwd.com/pop-culture/celebrity-news/elsie-hewitt-retro-reformation-dress-nyc-1239510656/",
-      "publishedAt": "Tue, 22 Dec 2026 23:17:36 +0000",
-      "summary": "The model and actress stepped out in New York City’s Chelsea district this weekend modeling a bit of a throwback ensemble.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "industry",
-        "runway",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": ""
-    },
-    {
-      "title": "New Era Makes Holiday Gifting Effortless With League-Wide Headwear & Apparel",
+      "title": "8 Drops You Don't Want to Miss This Week",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/new-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel",
-      "publishedAt": "Tue, 22 Dec 2026 15:00:45 +0000",
-      "summary": "With the holiday season in full swing, the New Era Gift Shop has rolled out a seasonal lineup covering every style, budget, and fanbase across the MLB, NBA, NFL, and NHL.In the \"Gifts for Him\" section, the focus is on rich textures and worn-in finishes. Standout headwear includes the New York Yankees Washed Black Corduroy 19TWENTY and Seattle SuperSonics Washed New Olive Corduroy 19TWENTY, both detailed with distressed visors, gray undervisors, and rear D-ring closures. For a cleaner finish, the New York Rangers Washed Black Nylon 19TWENTY Snapback brings a subtle sheen, while the New York Yan",
+      "url": "https://hypebeast.com/2026/12/best-drops-december-week-4-palace-oakley-kith-sacai",
+      "publishedAt": "Wed, 23 Dec 2026 13:30:07 +0000",
+      "summary": "With another week upon us, we have yet another installment of our product drops series.This week’s lineup kicks off with Palace Skateboards closing out its Holiday 2026 season with a mountain-ready Oakley capsule. sacai follows with its 2027 collections and a collaboration with Soul II Soul, while Madhappy and Spyder reunite to celebrate Madhappy’s new Aspen flagship. Kith marks 25 years of The Lord of the Rings with a campaign fronted by Elijah Wood, and Pharrell Williams’ ICECREAM taps into American trucking culture for Pre-Spring 2027. WILDSIDE Yohji Yamamoto and NEEDLES split a mohair card",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
         "brand",
-        "trend"
+        "trend",
+        "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fnew-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel-00.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fbest-drops-december-week-4-palace-oakley-kith-sacai-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Hiromichi Ochiai Appointed as Team Japan's Fashion Director for the 2028 Olympics",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics",
+      "publishedAt": "Wed, 23 Dec 2026 10:35:36 +0000",
+      "summary": "Summary The Japanese Olympic Committee (JOC) names FACETASM and Convenience Wear designer Hiromichi Ochiai as team Japan's Fashion Director.Known for founding FACETASM and directing FamilyMart's Convenience Wear line, Ochiai will oversee concept planning and design supervision for official ceremonial wear.The role tasks Ochiai with collaborating alongside the JOC's Athletes' Committee to showcase Team Japan's appeal from a fashion and cultural perspective. The Japanese Olympic Committee (JOC) has tapped Hiromichi Ochiai, founder of FACETASM and creative director of FamilyMart's Convenience Wea",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fhiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-olympics-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "HWA and Automobili Amos Debut a Collaborative Capsule With a Twist",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/hwa-x-automobili-amos-evo-carpretzel-collaboration-release-info",
+      "publishedAt": "Wed, 23 Dec 2026 09:51:14 +0000",
+      "summary": "Summary HWA and Automobili Amos debut a six-piece collaborative capsule.The lineup pairs Malachite Green EVO designs with playful Capretzel pretzel motifs.Pieces run from approx. $11 to $107 USD and are available online now. HWA has teamed up with Automobili Amos to debut a collaborative lifestyle capsule collection. Bridging German engineering heritage and Italian automotive culture, the release reflects a shared passion for design, motorsport, and automotive history. It is a deliberate step away from sprawling seasonal drops. Instead, the lineup delivers six curated pieces across two primary",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fhwa-x-automobili-amos-evo-carpretzel-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "A Closer Look at Louis Vuitton’s Keith Haring Collection",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/louis-vuitton-keith-haring-collection-bags-motion-mule-2027-release-info",
+      "publishedAt": "Wed, 23 Dec 2026 09:37:21 +0000",
+      "summary": "Five of Keith Haring’s figures dance across the bottom of Louis Vuitton’s Monogram Pochette Accessoires Vintage, each in a different color. On the Motion Mule, one breaks away from the group. With both arms raised, the figure holds up the back of the shoe, forming its 5.5 cm heel.Haring put his own stamp on Vuitton luggage decades ago. In 1984, the artist hand-painted a piece from the French house. Vuitton credits its rediscovery with inspiring a deeper look into his work, which Nicolas Ghesquière brought to the Cruise 2027 runway at New York’s Frick Collection.For the January release, Vuitton",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Flouis-vuitton-keith-haring-collection-2027-000.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
-    "trend",
+    "streetwear",
     "brand",
-    "industry",
-    "runway",
-    "streetwear"
+    "trend",
+    "runway"
   ],
   "sourceUrls": [
-    "https://fashionista.com/2026/12/my-sunday-ski-skiwear-brand",
-    "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date",
-    "https://hypebeast.com/2026/12/obukuro-nariaki-ssz-beams-t-collabo-release-info",
-    "https://wwd.com/pop-culture/celebrity-news/elsie-hewitt-retro-reformation-dress-nyc-1239510656/",
-    "https://hypebeast.com/2026/12/new-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel"
+    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-rick-owens-7",
+    "https://hypebeast.com/2026/12/best-drops-december-week-4-palace-oakley-kith-sacai",
+    "https://hypebeast.com/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics",
+    "https://hypebeast.com/2026/12/hwa-x-automobili-amos-evo-carpretzel-collaboration-release-info",
+    "https://hypebeast.com/2026/12/louis-vuitton-keith-haring-collection-bags-motion-mule-2027-release-info"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-23T03:59:42.548Z"
+  "createdAt": "2026-12-24T04:05:05.581Z"
 }
