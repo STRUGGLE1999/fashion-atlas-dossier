@@ -1,44 +1,43 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "New Arrivals From HBX: Rick Owens",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-rick-owens-7",
-      "publishedAt": "Wed, 23 Dec 2026 15:08:38 +0000",
-      "summary": "Brand Information: California-born, Paris-based designer Rick Owens founded his namesake line in 1994. Owens reinterpreted luxury wear by infusing a dark elegance into his designs. A year after his first Vogue-sponsored runway show in New York, Rick Owens won the 2002 CFDA New Talent Award, further solidifying his vision for comfort through draped silhouettes. Rick Owen's dark gothic couture remains critically acclaimed and has generated an intense cult following in the underground glam rock and grunge communities all through the world.Price Range: $175.00 USD - $4,345.00 USDWhere to Buy: Avai",
+      "title": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
+      "publishedAt": "Thu, 24 Dec 2026 18:15:45 +0000",
+      "summary": "Supremely romantic, avant-garde, but also surprisingly toned-down for this particular expat: Costume designer Marylin Fitoussi breaks down Emily Cooper’s fashionable farewell.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "streetwear",
-        "brand",
+        "runway",
         "trend",
-        "runway"
+        "brand"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fshort-level-ls-t-1-black-product-1-25ed0733_1798038421.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://assets.vogue.com/photos/6b2d5c8a73177d6b5e42b71b/master/pass/EIP-0610.png"
     },
     {
-      "title": "8 Drops You Don't Want to Miss This Week",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/best-drops-december-week-4-palace-oakley-kith-sacai",
-      "publishedAt": "Wed, 23 Dec 2026 13:30:07 +0000",
-      "summary": "With another week upon us, we have yet another installment of our product drops series.This week’s lineup kicks off with Palace Skateboards closing out its Holiday 2026 season with a mountain-ready Oakley capsule. sacai follows with its 2027 collections and a collaboration with Soul II Soul, while Madhappy and Spyder reunite to celebrate Madhappy’s new Aspen flagship. Kith marks 25 years of The Lord of the Rings with a campaign fronted by Elijah Wood, and Pharrell Williams’ ICECREAM taps into American trucking culture for Pre-Spring 2027. WILDSIDE Yohji Yamamoto and NEEDLES split a mohair card",
+      "title": "He’s Not Santa, but He Delivers Christmas Wedding Magic",
+      "sourceName": "The New York Times Fashion & Style",
+      "url": "https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.html",
+      "publishedAt": "Thu, 24 Dec 2026 16:15:07 +0000",
+      "summary": "David Beahm, a New York City-based event designer, and his team transform ordinary venues into enchanting winter wonderlands for holiday-obsessed couples.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "streetwear",
-        "brand",
+        "style",
+        "culture",
         "trend",
-        "runway"
+        "brand"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fbest-drops-december-week-4-palace-oakley-kith-sacai-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://static01.nyt.com/images/2026/12/24/fashion/24ST-QA-HOLIDAY-MAXING-WED/24ST-QA-HOLIDAY-MAXING-WED-mediumSquareAt3X.png"
     },
     {
-      "title": "Hiromichi Ochiai Appointed as Team Japan's Fashion Director for the 2028 Olympics",
+      "title": "Arc’teryx and BEAMS BOY Dress Winter Shells in “Night Rose”",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics",
-      "publishedAt": "Wed, 23 Dec 2026 10:35:36 +0000",
-      "summary": "Summary The Japanese Olympic Committee (JOC) names FACETASM and Convenience Wear designer Hiromichi Ochiai as team Japan's Fashion Director.Known for founding FACETASM and directing FamilyMart's Convenience Wear line, Ochiai will oversee concept planning and design supervision for official ceremonial wear.The role tasks Ochiai with collaborating alongside the JOC's Athletes' Committee to showcase Team Japan's appeal from a fashion and cultural perspective. The Japanese Olympic Committee (JOC) has tapped Hiromichi Ochiai, founder of FACETASM and creative director of FamilyMart's Convenience Wea",
+      "url": "https://hypebeast.com/2026/12/arcteryx-beams-boy-night-rose-collection-release-date",
+      "publishedAt": "Thu, 24 Dec 2026 12:38:31 +0000",
+      "summary": "Summary The collection arrives January 8, 2027 at BEAMS BOY Harajuku and online in JapanThe Beta SL Jacket and Squamish Hoody return in pale pinkPrices range from ¥7,700 JPY for the beanie to ¥84,700 JPY for the Beta SL BEAMS BOY is taking Arc’teryx back into the snow for “Night Rose,” a six-piece exclusive arriving in Japan on January 8, 2027. The collection pairs pale pink shells with black hardware, reversing the combination on a black waist pack stitched with a pink Archaeopteryx logo.Where March’s “Cosmic Bloom” drew on desert wildflowers, the new palette takes its cue from the last stret",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -46,53 +45,53 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fhiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-olympics-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Farcteryx-beams-boy-night-rose-00.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "HWA and Automobili Amos Debut a Collaborative Capsule With a Twist",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/hwa-x-automobili-amos-evo-carpretzel-collaboration-release-info",
-      "publishedAt": "Wed, 23 Dec 2026 09:51:14 +0000",
-      "summary": "Summary HWA and Automobili Amos debut a six-piece collaborative capsule.The lineup pairs Malachite Green EVO designs with playful Capretzel pretzel motifs.Pieces run from approx. $11 to $107 USD and are available online now. HWA has teamed up with Automobili Amos to debut a collaborative lifestyle capsule collection. Bridging German engineering heritage and Italian automotive culture, the release reflects a shared passion for design, motorsport, and automotive history. It is a deliberate step away from sprawling seasonal drops. Instead, the lineup delivers six curated pieces across two primary",
+      "title": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
+      "publishedAt": "Thu, 24 Dec 2026 06:46:21 +0000",
+      "summary": "“Emily in Paris” costume designer Marylin Fitoussi talks us through the fashion of the final season, from Emily’s unexpected final look to her all-time favorite “Emily in Paris” outfit.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "streetwear",
-        "brand",
+        "runway",
         "trend",
-        "runway"
+        "brand"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fhwa-x-automobili-amos-evo-carpretzel-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://assets.vogue.com/photos/6b2cbf0f1b1e2ddc91fdbed4/master/pass/EIP_Unit_01233RC%20(1).jpg"
     },
     {
-      "title": "A Closer Look at Louis Vuitton’s Keith Haring Collection",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/louis-vuitton-keith-haring-collection-bags-motion-mule-2027-release-info",
-      "publishedAt": "Wed, 23 Dec 2026 09:37:21 +0000",
-      "summary": "Five of Keith Haring’s figures dance across the bottom of Louis Vuitton’s Monogram Pochette Accessoires Vintage, each in a different color. On the Motion Mule, one breaks away from the group. With both arms raised, the figure holds up the back of the shoe, forming its 5.5 cm heel.Haring put his own stamp on Vuitton luggage decades ago. In 1984, the artist hand-painted a piece from the French house. Vuitton credits its rediscovery with inspiring a deeper look into his work, which Nicolas Ghesquière brought to the Cruise 2027 runway at New York’s Frick Collection.For the January release, Vuitton",
+      "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
+      "publishedAt": "Fri, 25 Dec 2026 03:48:24 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "streetwear",
-        "brand",
+        "runway",
         "trend",
-        "runway"
+        "brand"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Flouis-vuitton-keith-haring-collection-2027-000.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg"
     }
   ],
   "trendTags": [
-    "streetwear",
-    "brand",
+    "runway",
     "trend",
-    "runway"
+    "brand",
+    "style",
+    "culture",
+    "streetwear"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-rick-owens-7",
-    "https://hypebeast.com/2026/12/best-drops-december-week-4-palace-oakley-kith-sacai",
-    "https://hypebeast.com/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics",
-    "https://hypebeast.com/2026/12/hwa-x-automobili-amos-evo-carpretzel-collaboration-release-info",
-    "https://hypebeast.com/2026/12/louis-vuitton-keith-haring-collection-bags-motion-mule-2027-release-info"
+    "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
+    "https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.html",
+    "https://hypebeast.com/2026/12/arcteryx-beams-boy-night-rose-collection-release-date",
+    "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
+    "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-24T04:05:05.581Z"
+  "createdAt": "2026-12-25T03:50:58.587Z"
 }
