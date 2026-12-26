@@ -1,43 +1,14 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
-      "publishedAt": "Thu, 24 Dec 2026 18:15:45 +0000",
-      "summary": "Supremely romantic, avant-garde, but also surprisingly toned-down for this particular expat: Costume designer Marylin Fitoussi breaks down Emily Cooper’s fashionable farewell.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b2d5c8a73177d6b5e42b71b/master/pass/EIP-0610.png"
-    },
-    {
-      "title": "He’s Not Santa, but He Delivers Christmas Wedding Magic",
-      "sourceName": "The New York Times Fashion & Style",
-      "url": "https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.html",
-      "publishedAt": "Thu, 24 Dec 2026 16:15:07 +0000",
-      "summary": "David Beahm, a New York City-based event designer, and his team transform ordinary venues into enchanting winter wonderlands for holiday-obsessed couples.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "style",
-        "culture",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://static01.nyt.com/images/2026/12/24/fashion/24ST-QA-HOLIDAY-MAXING-WED/24ST-QA-HOLIDAY-MAXING-WED-mediumSquareAt3X.png"
-    },
-    {
-      "title": "Arc’teryx and BEAMS BOY Dress Winter Shells in “Night Rose”",
+      "title": "New Arrivals From HBX: Maison Margiela",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/arcteryx-beams-boy-night-rose-collection-release-date",
-      "publishedAt": "Thu, 24 Dec 2026 12:38:31 +0000",
-      "summary": "Summary The collection arrives January 8, 2027 at BEAMS BOY Harajuku and online in JapanThe Beta SL Jacket and Squamish Hoody return in pale pinkPrices range from ¥7,700 JPY for the beanie to ¥84,700 JPY for the Beta SL BEAMS BOY is taking Arc’teryx back into the snow for “Night Rose,” a six-piece exclusive arriving in Japan on January 8, 2027. The collection pairs pale pink shells with black hardware, reversing the combination on a black waist pack stitched with a pink Archaeopteryx logo.Where March’s “Cosmic Bloom” drew on desert wildflowers, the new palette takes its cue from the last stret",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-maison-margiela-2",
+      "publishedAt": "Fri, 25 Dec 2026 15:22:49 +0000",
+      "summary": "Brand Information: Maison Margiela is a Paris-based fashion house founded in 1988 by Martin Margiela. The brand is best known for its progressive aesthetic and unique approach to deconstructing, reinventing, and redefining men’s and womenswear. It is a design philosophy that permeates into a wide range of ready-to-wear items such as T-shirts, sweaters, hoodies, and crewnecks, as well as other complementary items such as bags, small leather goods, and shoes. Currently, Maison Margiela is headed by the four-time winner of British Designer of the Year, couturier John Galliano. Galliano has also s",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
@@ -45,27 +16,43 @@
         "trend",
         "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Farcteryx-beams-boy-night-rose-00.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpatch-jersey-shorts-2-shale-rock-product-1-2344c6db_1798212121.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
-      "publishedAt": "Thu, 24 Dec 2026 06:46:21 +0000",
-      "summary": "“Emily in Paris” costume designer Marylin Fitoussi talks us through the fashion of the final season, from Emily’s unexpected final look to her all-time favorite “Emily in Paris” outfit.",
+      "title": "HOMME PLISSÉ ISSEY MIYAKE Turns Paper Cutouts Into Pleats for SS27",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/homme-plisse-issey-miyake-spring-summer-2027-lookbook-release-info",
+      "publishedAt": "Sat, 26 Dec 2026 00:32:17 +0000",
+      "summary": "Summary HOMME PLISSÉ ISSEY MIYAKE drew on paper cutouts and the colors of Nice for Spring/Summer 2027The collection includes a pleated coat with an overlapping collar and knits inspired by cactiThe first pieces arrive in Japan on January 5, with monthly drops through June On a cobalt blue coat in HOMME PLISSÉ ISSEY MIYAKE’s Spring/Summer 2027 collection, a single button holds one side of the collar across the chest. Above it, the pleats fan out under the chin like the corner of a page being turned.The Japanese label looked to layered paper cutouts to develop its latest collection, titled “Laye",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "runway",
+        "streetwear",
+        "brand",
         "trend",
-        "brand"
+        "runway"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b2cbf0f1b1e2ddc91fdbed4/master/pass/EIP_Unit_01233RC%20(1).jpg"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fhomme-plisse-issey-miyake-ss27-paper-00.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
+      "title": "WTAPS Puts Eric Haze’s Handstyle Across a Black Varsity Jacket",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/wtaps-eric-haze-varsity-jacket-re-haze-january-2027-release",
+      "publishedAt": "Fri, 25 Dec 2026 10:39:09 +0000",
+      "summary": "Summary WTAPS is releasing a varsity jacket, T-shirt and sweatshirt featuring graphics Eric Haze drew for his 2024 RE.HAZE exhibition.The collection launches online at noon JST on January 2, 2027, with the Aoyama store following on January 6. From the front, the first hint of Eric Haze’s hand on the new WTAPS varsity jacket is a small embroidered lockup on the chest. Turn it around and a jagged white graphic stretches from shoulder to shoulder, cut from the same recycled leather that WTAPS uses for the sleeves.The New York artist originally drew the graphic for WTAPS as part of his 2024 RE.HAZ",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fwtaps-eric-haze-re-haze-varsity-00.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
-      "publishedAt": "Fri, 25 Dec 2026 03:48:24 +0000",
+      "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
+      "publishedAt": "Sat, 26 Dec 2026 03:47:50 +0000",
       "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
@@ -73,25 +60,38 @@
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg"
+    },
+    {
+      "title": "Nike Reportedly Taps CPFM, CDG PLAY and POP MART for the 2027 Women’s World Cup",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/nike-2027-womens-world-cup-cpfm-cdg-play-pop-mart-martine-rose-report",
+      "publishedAt": "Sat, 26 Dec 2026 00:33:17 +0000",
+      "summary": "Summary Nike is reportedly planning six apparel and footwear capsules for the 2027 FIFA Women’s World Cup in BrazilThe proposed pairings include Cactus Plant Flea Market for the US, CDG PLAY for France and POP MART for ChinaNike has yet to announce the collaborations or release dates Nike is reportedly teaming up with Cactus Plant Flea Market, COMME des GARÇONS PLAY and POP MART for the 2027 FIFA Women’s World Cup in Brazil. The three are among six names linked to a series of apparel and footwear collections, each tied to a national federation.According to Sneaker Market RO, Cactus Plant Flea ",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fnike-womens-world-cup-2027-report-brazil-2026-00.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
-    "runway",
-    "trend",
+    "streetwear",
     "brand",
-    "style",
-    "culture",
-    "streetwear"
+    "trend",
+    "runway"
   ],
   "sourceUrls": [
-    "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
-    "https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.html",
-    "https://hypebeast.com/2026/12/arcteryx-beams-boy-night-rose-collection-release-date",
-    "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
-    "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli"
+    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-maison-margiela-2",
+    "https://hypebeast.com/2026/12/homme-plisse-issey-miyake-spring-summer-2027-lookbook-release-info",
+    "https://hypebeast.com/2026/12/wtaps-eric-haze-varsity-jacket-re-haze-january-2027-release",
+    "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
+    "https://hypebeast.com/2026/12/nike-2027-womens-world-cup-cpfm-cdg-play-pop-mart-martine-rose-report"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-25T03:50:58.587Z"
+  "createdAt": "2026-12-26T03:48:41.019Z"
 }
