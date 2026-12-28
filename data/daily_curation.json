@@ -1,71 +1,44 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "New Arrivals From HBX: Human Made",
+      "title": "New Arrivals From HBX: Maison Margiela",
       "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-13",
-      "publishedAt": "Sat, 26 Dec 2026 15:01:49 +0000",
-      "summary": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with excellent craftsmanship and unique graphics. Based on a casual American style, the brand has a wide range of tastes including workwear, military, sports, outdoor, and classic. Combined with a variety of streetwear, HUMAN MADE definitely has something tailor-made for you.Price Range: $15.00 USD - $1,165.00 USDWhere to Buy: Avail",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-maison-margiela-2",
+      "publishedAt": "Fri, 25 Dec 2026 15:22:49 +0000",
+      "summary": "Brand Information: Maison Margiela is a Paris-based fashion house founded in 1988 by Martin Margiela. The brand is best known for its progressive aesthetic and unique approach to deconstructing, reinventing, and redefining men’s and womenswear. It is a design philosophy that permeates into a wide range of ready-to-wear items such as T-shirts, sweaters, hoodies, and crewnecks, as well as other complementary items such as bags, small leather goods, and shoes. Currently, Maison Margiela is headed by the four-time winner of British Designer of the Year, couturier John Galliano. Galliano has also s",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
         "brand",
-        "trend"
+        "trend",
+        "runway"
       ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fgraphic-t-shirt-black-85-product-1-d0e9e8d6_1798297141.jpg?w=800&cbr=1&q=90&fit=max"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpatch-jersey-shorts-2-shale-rock-product-1-2344c6db_1798212121.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
-      "publishedAt": "Thu, 24 Dec 2026 18:15:45 +0000",
-      "summary": "Supremely romantic, avant-garde, but also surprisingly toned-down for this particular expat: Costume designer Marylin Fitoussi breaks down Emily Cooper’s fashionable farewell.",
+      "title": "HOMME PLISSÉ ISSEY MIYAKE Turns Paper Cutouts Into Pleats for SS27",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/homme-plisse-issey-miyake-spring-summer-2027-lookbook-release-info",
+      "publishedAt": "Sat, 26 Dec 2026 00:32:17 +0000",
+      "summary": "Summary HOMME PLISSÉ ISSEY MIYAKE drew on paper cutouts and the colors of Nice for Spring/Summer 2027The collection includes a pleated coat with an overlapping collar and knits inspired by cactiThe first pieces arrive in Japan on January 5, with monthly drops through June On a cobalt blue coat in HOMME PLISSÉ ISSEY MIYAKE’s Spring/Summer 2027 collection, a single button holds one side of the collar across the chest. Above it, the pleats fan out under the chin like the corner of a page being turned.The Japanese label looked to layered paper cutouts to develop its latest collection, titled “Laye",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "runway",
+        "streetwear",
+        "brand",
         "trend",
-        "brand"
+        "runway"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b2d5c8a73177d6b5e42b71b/master/pass/EIP-0610.png"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fhomme-plisse-issey-miyake-ss27-paper-00.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "He’s Not Santa, but He Delivers Christmas Wedding Magic",
-      "sourceName": "The New York Times Fashion & Style",
-      "url": "https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.html",
-      "publishedAt": "Thu, 24 Dec 2026 16:15:07 +0000",
-      "summary": "David Beahm, a New York City-based event designer, and his team transform ordinary venues into enchanting winter wonderlands for holiday-obsessed couples.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "style",
-        "culture",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://static01.nyt.com/images/2026/12/24/fashion/24ST-QA-HOLIDAY-MAXING-WED/24ST-QA-HOLIDAY-MAXING-WED-mediumSquareAt3X.png"
-    },
-    {
-      "title": "Atelier Versace Fall 1995 Couture",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
-      "publishedAt": "Sun, 27 Dec 2026 03:19:42 +0000",
-      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg"
-    },
-    {
-      "title": "Olivia Wilde’s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her ‘House’&#160;Days",
+      "title": "Six Luxury Shoe Collaborations That Defined&#160;2026",
       "sourceName": "WWD",
-      "url": "https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146/",
-      "publishedAt": "Sat, 26 Dec 2026 07:00:00 +0000",
-      "summary": "The two-time 2027 Golden Globe nominee has brought designs by Gucci, Marchesa, Michael Kors Collection and more to the awards ceremony.",
+      "url": "https://wwd.com/footwear-news/shoe-trends/luxury-shoe-collaborations-2026-celine-reebok-1239506189/",
+      "publishedAt": "Sun, 27 Dec 2026 06:00:00 +0000",
+      "summary": "Celine and Reebok won the Collaboration of the Year Award at the 2026 FNAAs for their sold-out Freestyle Lo sneaker, one of many high-fashion footwear crossovers released this year.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "industry",
@@ -74,6 +47,34 @@
         "trend"
       ],
       "imageUrl": ""
+    },
+    {
+      "title": "Gucci Spring 1997 Ready-to-Wear",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
+      "publishedAt": "Mon, 28 Dec 2026 03:51:00 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b252fd7a3d3ed12ba1c1579/master/pass/00039-gucci-spring-1997-ready-to-wear-CN10078131-georgina-grenville.jpg"
+    },
+    {
+      "title": "The Velvet Opera Coat Trend Is Taking Over This Winter—8 Ways to Style It",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/velvet-opera-coat-trend",
+      "publishedAt": "Sun, 27 Dec 2026 11:00:00 +0000",
+      "summary": "From casual weekend looks inspired by Jennifer Lawrence to glamorous evening ensembles, discover eight ways to wear the velvet opera coat trend this winter.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b299c6319ee83fbf03d40e0/master/pass/122126_holding_velvetoperacoats.jpg"
     }
   ],
   "trendTags": [
@@ -81,18 +82,16 @@
     "brand",
     "trend",
     "runway",
-    "style",
-    "culture",
     "industry"
   ],
   "sourceUrls": [
-    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-13",
-    "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
-    "https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.html",
-    "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
-    "https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146/"
+    "https://hypebeast.com/2026/12/new-arrivals-from-hbx-maison-margiela-2",
+    "https://hypebeast.com/2026/12/homme-plisse-issey-miyake-spring-summer-2027-lookbook-release-info",
+    "https://wwd.com/footwear-news/shoe-trends/luxury-shoe-collaborations-2026-celine-reebok-1239506189/",
+    "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
+    "https://www.vogue.com/article/velvet-opera-coat-trend"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-27T03:24:10.302Z"
+  "createdAt": "2026-12-28T03:52:55.836Z"
 }
