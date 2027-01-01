@@ -1,14 +1,28 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Rita Ora Does Dalmatian Print in New York City Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Hosting&#160;Stint",
+      "title": "Balenciaga Fall 1999 Ready-to-Wear",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
+      "publishedAt": "Fri, 01 Jan 2027 04:33:27 +0000",
+      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b29030501590cc99007d668/master/pass/00012-balenciaga-fall-1999-ready-to-wear-CN10078409-anne-catherine-lacroix.jpg"
+    },
+    {
+      "title": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and&#160;More",
       "sourceName": "WWD",
-      "url": "https://wwd.com/pop-culture/celebrity-news/rita-ora-tom-ford-coat-new-years-eve-prep-new-york-city-1239516220/",
-      "publishedAt": "Wed, 30 Dec 2026 18:44:09 +0000",
-      "summary": "The singer and actress bundled up in a look from Tom Ford's fall 2026 ready-to-wear collection.",
+      "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/",
+      "publishedAt": "Thu, 31 Dec 2026 18:24:54 +0000",
+      "summary": "See how the actress and model's style has evolved over the last few years.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "industry",
@@ -19,77 +33,64 @@
       "imageUrl": ""
     },
     {
-      "title": "Ralph Lauren Fall 1999 Ready-to-Wear",
+      "title": "“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorite Fashion Collection",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
-      "publishedAt": "Thu, 31 Dec 2026 04:15:13 +0000",
-      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "url": "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
+      "publishedAt": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "summary": "Michael Kors on why this 1975 collection by Halston remains a touchstone.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "runway",
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b23cbeea22d6b50aec40e8f/master/pass/00044-ralph-lauren-fall-1999-ready-to-wear-CN10074348-teresa-lourenco.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b29607f3de0cf7793507137/master/pass/GettyImages-1939562970.jpg"
     },
     {
-      "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
-      "publishedAt": "Thu, 31 Dec 2026 04:15:13 +0000",
-      "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
+      "title": "HUMAN MADE Puts Its New Year Sheep on a Stadium Jacket and a Handmade Toy",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+      "publishedAt": "Thu, 31 Dec 2026 11:20:50 +0000",
+      "summary": "Summary HUMAN MADE’s Year of the Sheep collection includes a wool stadium jacket, a check shirt and a keyringThe handmade sheep figure is exclusive to the online storeSales begin January 2 at 11 a.m. JST After turning its heart logo into a wooden New Year offering, HUMAN MADE has given the zodiac animal for 2027 a wardrobe of its own. A curly-horned sheep appears across six pieces in the Japanese label’s first release of the year.On the Wool Stadium Jacket, a varsity “H” sits on the chest, leaving the back to the sheep and two rows of cream lettering. The same face peeks out from the back of a",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
-        "runway",
+        "streetwear",
+        "brand",
         "trend",
-        "brand"
+        "runway"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhuman-made-sheep-2027-wide-00.jpg?w=800&cbr=1&q=90&fit=max"
     },
     {
-      "title": "Model’s Own: This London Chef Goes Through 8 or 9 Black T-Shirts A Week",
-      "sourceName": "Highsnobiety",
-      "url": "https://www.highsnobiety.com/p/sertac-dirik-models-own/",
-      "publishedAt": "Wed, 30 Dec 2026 15:37:22 GMT",
-      "summary": "Chef and Kid co-founder Sertaç Dirik shares his personal style diary.",
+      "title": "BAPE 2026: A Year of Cultural Domination, Iconic Collaborations and Global Expansion",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion",
+      "publishedAt": "Thu, 31 Dec 2026 08:12:55 +0000",
+      "summary": "Since its 1993 inception in the heart of Harajuku, BAPE® has operated under a single ethos: challenge expectations, champion outliers, and elevate fearless expression. Throughout 2026, the Japanese streetwear titan has channeled that philosophy into a wave of global cultural momentum, bridging the worlds between high-octane motorsport, chart-topping music icons, basketball’s golden era, and architectural flagship experiences across three continents.On the music front, BAPE® collaborated with global K-pop phenomenon Stray Kids, first launching a Fall/Winter capsule before reuniting with all eig",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "streetwear",
         "brand",
         "trend"
       ],
-      "imageUrl": ""
-    },
-    {
-      "title": "The Best Model-Off-Duty Style of 2026",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/slideshow/model-off-duty-style-2026",
-      "publishedAt": "Wed, 30 Dec 2026 12:00:00 +0000",
-      "summary": "For those looking for some new outfit inspiration, fear not, for there won’t be a dearth of model-off-duty style for long: couture week kicks off in January.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b2180ed728bb35c5335362b/master/pass/2297149841"
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Finside-bapes-2026-global-takeover-000.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
-    "industry",
     "runway",
-    "brand",
     "trend",
+    "brand",
+    "industry",
     "streetwear"
   ],
   "sourceUrls": [
-    "https://wwd.com/pop-culture/celebrity-news/rita-ora-tom-ford-coat-new-years-eve-prep-new-york-city-1239516220/",
-    "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
-    "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
-    "https://www.highsnobiety.com/p/sertac-dirik-models-own/",
-    "https://www.vogue.com/slideshow/model-off-duty-style-2026"
+    "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
+    "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/",
+    "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
+    "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+    "https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2026-12-31T04:18:34.747Z"
+  "createdAt": "2027-01-01T04:37:23.670Z"
 }
