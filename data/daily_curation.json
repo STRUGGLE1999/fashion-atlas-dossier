@@ -1,13 +1,43 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "title": "今日时尚策展简报",
   "summary": "系统已基于公开 RSS 来源完成趋势、秀场与品牌动态筛选。AI 主编生成暂不可用，当前使用规则策展兜底。原因：{\"error\":{\"code\":\"MODEL_PRICE_NOT_CONFIGURED\",\"message\":\"gemini-3.7-flash模型在gemini的官方订阅渠道未配置，请你选择该key支持的模型\"}}",
   "items": [
     {
-      "title": "Balenciaga Fall 1999 Ready-to-Wear",
+      "title": "House of Errors Celebrates Seven Years With a Whimsical Ode to Nature and Craft",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info",
+      "publishedAt": "Fri, 01 Jan 2027 17:00:21 +0000",
+      "summary": "Since launching House of Errors in 2020, London designer Fully has carved out a space for playful luxury outside the seasonal calendar. Now entering its seventh year, the label marks the milestone with an anniversary collection rooted in tactile craftsmanship and Mother Nature's innate whimsy. Guided by experimentation, the range unfolds across two interconnected chapters.The narrative opens in a thriving wheat field with the Knitted Lawnmower Rugby, whose woven pastoral scene echoes the landscape around it. That rural charm flows into the three-piece \"Lovers Lifetime\" set, comprising a short-",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhouse-of-errors-7th-anniversary-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
+      "sourceName": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info",
+      "publishedAt": "Fri, 01 Jan 2027 08:00:27 +0000",
+      "summary": "Summary Opening at the Barbican Art Gallery in London, Characters of Fashion explores the relationship between literature and contemporary fashion.The exhibition moves from intimate upstairs vignettes of author archives to a maze-like garden party of fictional icons downstairs.Running from April 15 to August 29, 2027, the show also features newly commissioned installations, a reading room, and film screenings. Barbican Art Gallery's Characters of Fashion exhibition officially arrives in London this spring, turning the gallery into a sprawling universe where literary archives meet contemporary ",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "streetwear",
+        "brand",
+        "trend",
+        "runway"
+      ],
+      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fbarbican-art-gallery-characters-of-fashion-exhibition-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+      "title": "Chanel Spring 1999 Ready-to-Wear",
       "sourceName": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
-      "publishedAt": "Fri, 01 Jan 2027 04:33:27 +0000",
+      "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
+      "publishedAt": "Sat, 02 Jan 2027 03:58:35 +0000",
       "summary": "公开来源显示，这条资讯与趋势、秀场或品牌动态相关，适合作为今日策展线索。",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
@@ -15,14 +45,28 @@
         "trend",
         "brand"
       ],
-      "imageUrl": "https://assets.vogue.com/photos/6b29030501590cc99007d668/master/pass/00012-balenciaga-fall-1999-ready-to-wear-CN10078409-anne-catherine-lacroix.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b227ac58a84fd150f7cff15/master/pass/00001-chanel-spring-1999-ready-to-wear-CN10007461-zora-star.jpg"
     },
     {
-      "title": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and&#160;More",
+      "title": "Rama Duwaji Brought Meaningful Sparkle to New Year’s Eve in an Up-and-Coming Syrian Designer",
+      "sourceName": "Vogue",
+      "url": "https://www.vogue.com/article/rama-duwaji-new-years-eve-ball-drop-zeina-issa-syrian-designer",
+      "publishedAt": "Fri, 01 Jan 2027 17:14:01 +0000",
+      "summary": "The first lady of New York City stepped out alongside her husband, Mayor Zohran Mamdani, to the Times Square Ball Drop wearing a top decorated with coins by the Central Saint Martins graduate Zeina Issa.",
+      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
+      "tags": [
+        "runway",
+        "trend",
+        "brand"
+      ],
+      "imageUrl": "https://assets.vogue.com/photos/6b37d9767a43b72745d3469c/master/pass/GettyImages-2312465012.jpg"
+    },
+    {
+      "title": "Personal Style Beats Trends in Shein&#160;Survey",
       "sourceName": "WWD",
-      "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/",
-      "publishedAt": "Thu, 31 Dec 2026 18:24:54 +0000",
-      "summary": "See how the actress and model's style has evolved over the last few years.",
+      "url": "https://wwd.com/sourcing-journal/industry-news/personal-style-beats-fashion-trends-in-shein-survey-1239516996/",
+      "publishedAt": "Fri, 01 Jan 2027 14:00:00 +0000",
+      "summary": "New consumer data from the fashion retailer reveals shoppers are ditching fleeting fads in favor of affordable basics.",
       "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
       "tags": [
         "industry",
@@ -31,66 +75,23 @@
         "trend"
       ],
       "imageUrl": ""
-    },
-    {
-      "title": "“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorite Fashion Collection",
-      "sourceName": "Vogue",
-      "url": "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
-      "publishedAt": "Thu, 31 Dec 2026 13:00:00 +0000",
-      "summary": "Michael Kors on why this 1975 collection by Halston remains a touchstone.",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "runway",
-        "trend",
-        "brand"
-      ],
-      "imageUrl": "https://assets.vogue.com/photos/6b29607f3de0cf7793507137/master/pass/GettyImages-1939562970.jpg"
-    },
-    {
-      "title": "HUMAN MADE Puts Its New Year Sheep on a Stadium Jacket and a Handmade Toy",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
-      "publishedAt": "Thu, 31 Dec 2026 11:20:50 +0000",
-      "summary": "Summary HUMAN MADE’s Year of the Sheep collection includes a wool stadium jacket, a check shirt and a keyringThe handmade sheep figure is exclusive to the online storeSales begin January 2 at 11 a.m. JST After turning its heart logo into a wooden New Year offering, HUMAN MADE has given the zodiac animal for 2027 a wardrobe of its own. A curly-horned sheep appears across six pieces in the Japanese label’s first release of the year.On the Wool Stadium Jacket, a varsity “H” sits on the chest, leaving the back to the sheep and two rows of cream lettering. The same face peeks out from the back of a",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend",
-        "runway"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhuman-made-sheep-2027-wide-00.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-      "title": "BAPE 2026: A Year of Cultural Domination, Iconic Collaborations and Global Expansion",
-      "sourceName": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion",
-      "publishedAt": "Thu, 31 Dec 2026 08:12:55 +0000",
-      "summary": "Since its 1993 inception in the heart of Harajuku, BAPE® has operated under a single ethos: challenge expectations, champion outliers, and elevate fearless expression. Throughout 2026, the Japanese streetwear titan has channeled that philosophy into a wave of global cultural momentum, bridging the worlds between high-octane motorsport, chart-topping music icons, basketball’s golden era, and architectural flagship experiences across three continents.On the music front, BAPE® collaborated with global K-pop phenomenon Stray Kids, first launching a Fall/Winter capsule before reuniting with all eig",
-      "recommendationReason": "命中趋势、秀场或品牌关键词，并保留原始来源链接，适合进入 FashionAtlas 今日策展池。",
-      "tags": [
-        "streetwear",
-        "brand",
-        "trend"
-      ],
-      "imageUrl": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Finside-bapes-2026-global-takeover-000.jpg?w=800&cbr=1&q=90&fit=max"
     }
   ],
   "trendTags": [
-    "runway",
-    "trend",
+    "streetwear",
     "brand",
-    "industry",
-    "streetwear"
+    "trend",
+    "runway",
+    "industry"
   ],
   "sourceUrls": [
-    "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
-    "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/",
-    "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
-    "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
-    "https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion"
+    "https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info",
+    "https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info",
+    "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
+    "https://www.vogue.com/article/rama-duwaji-new-years-eve-ball-drop-zeina-issa-syrian-designer",
+    "https://wwd.com/sourcing-journal/industry-news/personal-style-beats-fashion-trends-in-shein-survey-1239516996/"
   ],
   "model": "heuristic-fallback",
   "simulated": true,
-  "createdAt": "2027-01-01T04:37:23.670Z"
+  "createdAt": "2027-01-02T04:01:28.828Z"
 }
